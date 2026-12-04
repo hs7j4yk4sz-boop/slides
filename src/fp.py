@@ -52,16 +52,16 @@ statement_light(d, 'how', 'How every ride works', '<span style="display:block;li
       sentence='You pay for an artwork, never for a chance.')
 
 # 5 — the machines (cut-outs, no background)
-mach = [('fp/cut-photobooth.png', 'Ten photobooths', 'AI<br>photo<br>booth', 'You sit down. The artist’s model remakes your portrait.', 'Concept model of a handmade photobooth in black and yellow plywood'),
-        ('fp/cut-arcade.png', 'Ten arcades', 'Play<br>to<br>art', 'The better you play, the better the artwork.', 'Concept model of a handmade arcade cabinet in black and yellow plywood'),
-        ('fp/cut-claw.png', 'Ten claws', 'Grab<br>a<br>print', 'You fish for a print. The AI made each one only once.', 'Concept model of a handmade claw machine filled with rolled prints'),
-        ('fp/cut-oracle.png', 'The Oracle', 'Ask<br>the<br>AI', 'Behind the curtain, a voice answers, and shows why.', 'Concept model of a handmade fortune-teller cabin with a curtain and stars')]
+mach = [('fp/mod-photobooth.png', 'Ten photobooths', 'AI<br>photo<br>booth', 'You step in. The artist’s model remakes your portrait.', 'Concept model of a photo booth in yellow and blue, with a lit sign and an NFC dragon printed on its side'),
+        ('fp/mod-arcade.png', 'Ten arcades', 'Play<br>to<br>art', 'The better you play, the better the artwork.', 'Concept model of a yellow arcade cabinet with a lit sign and an NFC dragon printed on its side'),
+        ('fp/mod-claw.png', 'Ten claws', 'Grab<br>a<br>print', 'You fish for a print. The AI made each one only once.', 'Concept model of a yellow claw machine filled with rolled prints, with an NFC dragon printed on its side'),
+        ('fp/mod-oracle.png', 'The Oracle', 'Ask<br>the<br>AI', 'Behind the curtain, a voice answers, and shows why.', 'Concept model of a blue fortune-teller cabin with a yellow curtain, stars and a lit orb')]
 mm = ''.join(f'<div class="col g20"><div class="row" style="align-items:flex-start;height:360px"><img src="{d.m(k)}" alt="{a}" style="height:360px;width:auto;flex:none">{screen(sc, style="margin:36px 0 0 -18px")}</div><h3 class="t t48">{t}</h3><p class="body mute">{l}</p></div>' for k, t, sc, l, a in mach)
 d.add('machines', sec('machines', '', f"""<div class="col g24 in"><p class="lab acc">The machines · concept models</p><h2 class="t t120">One artist per machine</h2></div>
 <div class="in2" style="display:grid;grid-template-columns:repeat(4, 1fr);column-gap:40px;align-items:start">{mm}</div>
-<p class="lead">Built by hand, signed by an artist, run by AI.</p>
+<p class="lead">Shown in NFC colours. On yours: your name, your style, your art.</p>
 {d.foot(5)}""",
-      f'The fair is made of machines, and each one is signed by an artist. Each has a small screen on its side that says what the AI does. In series: ten photobooths, where the artist’s model remakes your portrait; ten arcades, where your score generates your artwork, so the better you play, the better the piece; ten claws, where you fish for a print that exists only once. Then the signature rides, starting with the Oracle, a fortune-teller cabin where a language and voice model answers behind a curtain. Also planned: a hall of doubles, a robot portraitist, darts, a shooting gallery. One container only in the exhibition. The machines are built by hand, in plywood, by the artists and a workshop; {TOOLS} run inside. The objects shown are concept models, not built yet, and the screens are illustrations.'))
+      f'The fair is made of machines, and each one is signed by an artist. Each has a small screen on its side that says what the AI does. In series: ten photobooths, where the artist’s model remakes your portrait; ten arcades, where your score generates your artwork, so the better you play, the better the piece; ten claws, where you fish for a print that exists only once. Then the signature rides, starting with the Oracle, a fortune-teller cabin where a language and voice model answers behind a curtain. Also planned: a hall of doubles, a robot portraitist, darts, a shooting gallery. One container only in the exhibition. They are shown here in NFC colours, with our dragons: on each one, the sign, the side panel and the curtain take the artist’s name, style and art. A workshop builds them; {TOOLS} run inside. The objects shown are concept models, not built yet, and the screens are illustrations.'))
 
 # 6 — breath (video)
 pause_video(d, 'builders', VID('art-factory-b'), 'Who builds them', 'The artists.',
@@ -71,9 +71,9 @@ pause_video(d, 'builders', VID('art-factory-b'), 'Who builds them', 'The artists
 credit('builders')
 
 # 7 — three dream matches (yellow, cut-outs)
-dreams = [('fp/cut-newsarcade.png', 'beeple', 'The arcade', 'Today’s<br>level', 'A game made from the day’s news. Beat it, win the print of the day.', 'Concept model: an arcade cabinet in a stand whose walls are covered with torn paper'),
-          ('fp/cut-blast.png', 'Dangiuz', 'The blast game', 'Push<br>to<br>blast', 'Place the charges, push the plunger. The wall blows, his city appears.', 'Concept model: a stand with a blasted plaster wall and a detonator box'),
-          ('fp/cut-ghost.png', 'XCOPY', 'The ghost train', 'Ride<br>the<br>glitch', 'One car, no rails. The screens remix his loops with your face.', 'Concept model: a stand lined with old television sets around a small two-seat car')]
+dreams = [('fp/mod-newsarcade.png', 'beeple', 'The arcade', 'Today’s<br>level', 'A game made from the day’s news. Beat it, win the print of the day.', 'Concept model: an arcade cabinet in a stand whose walls are covered with front pages'),
+          ('fp/mod-blast.png', 'Dangiuz', 'The blast game', 'Push<br>to<br>blast', 'Place the charges, push the plunger. The wall blows, his city appears.', 'Concept model: a stand with a blasted wall that opens on a city at night, and a detonator box'),
+          ('fp/mod-ghost.png', 'XCOPY', 'The ghost train', 'Ride<br>the<br>glitch', 'One car, no rails. The screens remix his loops with your face.', 'Concept model: a stand lined with screens around a small two-seat car')]
 dd = ''.join(f'<div class="col g16"><div class="row" style="align-items:flex-start;height:400px"><img src="{d.m(k)}" alt="{a}" style="height:400px;width:auto;flex:none">{screen(sc, 160, 32, "margin:60px 0 0 -20px")}</div><p class="lab acc" style="padding-top:8px">{r}</p><h3 class="t t64">{w}</h3><p class="body">{l}</p></div>' for k, w, r, sc, l, a in dreams)
 d.add('dreams', sec('dreams', 'paper', f"""<div class="col g24 in"><p class="lab acc">Three dream matches · ideas to open the conversation, not confirmed projects</p><h2 class="t t120">What if they built a ride?</h2></div>
 <div class="in2" style="display:grid;grid-template-columns:repeat(3, 1fr);column-gap:56px;align-items:start">{dd}</div>
@@ -138,10 +138,10 @@ d.add('return', sec('return', 'paper', f"""<div class="col g24 in"><p class="lab
 
 # 12 — four ways in, with prices: starting points, every partnership is custom
 cutv = lambda k, h=250: f'<img src="{d.m(k)}" alt="" style="height:{h}px;width:auto">'
-ways = [(cutv('fp/cut-photobooth.png'), 'The fair at NFC', 'FAIR PLAY at NFC Summit, 27 — 29 May, presented by you.', '€30,000', 'Platinum'),
-        (cutv('fp/cut-arcade.png'), 'The hackathon', 'Developers and artists build the games of the fair with your tools.', '€50,000', 'Platinum'),
+ways = [(cutv('fp/mod-photobooth.png'), 'The fair at NFC', 'FAIR PLAY at NFC Summit, 27 — 29 May, presented by you.', '€30,000', 'Platinum'),
+        (cutv('fp/mod-arcade.png'), 'The hackathon', 'Developers and artists build the games of the fair with your tools.', '€50,000', 'Platinum'),
         (f'<img src="{d.m("px/expo-crowd.jpg")}" alt="Visitors in an exhibition room of the Art Factory at NFC Summit 2026" style="width:100%;height:250px;object-fit:cover">', 'The residency', '100 artists, 90 days online, then an exhibition in your name.', '€90,000', 'Platinum'),
-        ('<div class="row" style="gap:10px;align-items:flex-end">' + ''.join(cutv(k, 120 if k.endswith('claw.png') or k.endswith('arcade.png') else 150) for k in ['fp/cut-photobooth.png', 'fp/cut-arcade.png', 'fp/cut-claw.png', 'fp/cut-oracle.png']) + '</div>', 'The season', 'Founding partner: the residency, the hackathon and the engine of the fair, all year.', '€250,000', 'Co-organizer')]
+        ('<div class="row" style="gap:10px;align-items:flex-end">' + ''.join(cutv(k, 120 if k.endswith('claw.png') or k.endswith('arcade.png') else 150) for k in ['fp/mod-photobooth.png', 'fp/mod-arcade.png', 'fp/mod-claw.png', 'fp/mod-oracle.png']) + '</div>', 'The season', 'Founding partner: the residency, the hackathon and the engine of the fair, all year.', '€250,000', 'Co-organizer')]
 wy = ''.join(f'''<div class="col g12"><div style="height:250px;display:flex;align-items:flex-end;justify-content:flex-start">{v}</div>
 <h3 class="t t48" style="padding-top:8px">{t}</h3><p class="small mute" style="min-height:98px">{l}</p>
 <div class="row g16" style="align-items:baseline"><p class="lab mute">From</p><p class="t t64 acc" style="white-space:nowrap">{p}</p></div>

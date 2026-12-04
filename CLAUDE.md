@@ -15,6 +15,7 @@ The decks themselves are generated from Python specs in `src/`, so every change 
 | `src/build_site.py` | Builds `index.html` and `decks/<slug>/index.html`; the `DECKS` list holds titles, audiences and descriptions shown on the home page | Yes, for the home page texts or a new deck |
 | `src/render.py` | Thumbnails, covers and PDFs (Playwright) | Rarely |
 | `src/tools/optimize_media.py` | Adds a photo, video or drawing to `media/`, made light for the web | Run it, don't edit media by hand |
+| `src/tools/machines/` | `scene.js` draws the FAIR PLAY machine concept models in 3D (NFC colours, a dragon and the artist's words on the side panel); `render.js` turns them into the `fp/mod-*.png` cut-outs | Yes, to change a machine: edit, render, then `optimize_media.py` |
 | `media/` | Every image and video the decks use, already graded and compressed | Through `optimize_media.py` |
 | `assets/` | Viewer (`viewer.js`, `viewer.css`), home page style (`hub.css`), favicon | For viewer or home page changes |
 | `decks/`, `index.html` | **Generated.** Never edit: rebuild instead | No |
