@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Kawaii Summit · for artists · NFC Summit 2027</title>
+<meta property="og:title" content="Kawaii Summit · for artists · NFC Summit 2027">
+<meta property="og:image" content="cover.jpg">
+<link rel="icon" href="../../assets/favicon.png">
+
+<link rel="stylesheet" href="../../assets/viewer.css">
+<style>
+@font-face { font-family: 'Knockout'; src: url('../../media/ks27/fonts/knockout.otf') format('opentype'); font-display: block; }
+@font-face { font-family: 'Neue Montreal'; src: url('../../media/ks27/fonts/neue-montreal-medium.ttf') format('truetype'); font-weight: 400 700; font-display: block; }
+:root {
+  --ink: #141018; --ink-2: #2C2440; --paper: #FFFFFF; --cream: #FFF9EE; --cream-2: #F4EEDF;
+  --pink: #C8106A; --pink-lt: #FF5FAE; --blue: #2E50D8; --green: #23955A;
+  --grey: #B9B6C8; --grey-deep: #6F6A86; --rule: rgba(20,16,24,0.18);
+}
+body { font-family: 'Neue Montreal', Arial, sans-serif; }
+section.s { background: var(--ink); color: var(--cream); padding: 96px 96px 160px; display: flex; flex-direction: column; justify-content: space-between; }
+section.paper { background: var(--paper); color: var(--ink); }
+section.cream { background: var(--cream); color: var(--ink); }
+section.sky { background: #BFDDF6; color: var(--ink); }
+section.pink { background: var(--pink); color: var(--paper); }
+section.bottom { justify-content: flex-end; }
+.bg { position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px; object-fit: cover; }
+.sky-veil { position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px; background: linear-gradient(180deg, rgba(255,255,255,0.35) 0%, rgba(255,255,255,0.12) 55%, rgba(255,255,255,0.5) 100%); }
+.shade-l { position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px; background: linear-gradient(90deg, rgba(20,16,24,0.88) 0%, rgba(20,16,24,0.5) 45%, rgba(20,16,24,0) 75%); }
+.shade-b { position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px; background: linear-gradient(0deg, rgba(20,16,24,0.92) 0%, rgba(20,16,24,0.45) 40%, rgba(20,16,24,0) 70%); }
+.t { font-family: 'Knockout', Impact, sans-serif; font-weight: 400; text-transform: uppercase; line-height: 0.88; letter-spacing: 0px; }
+.t320 { font-size: 320px; line-height: 0.84; }
+.t200 { font-size: 200px; line-height: 0.86; }
+.t150 { font-size: 150px; }
+.t120 { font-size: 120px; }
+.t96 { font-size: 96px; }
+.t64 { font-size: 64px; line-height: 0.92; }
+.t48 { font-size: 48px; line-height: 0.95; }
+.t36 { font-size: 36px; line-height: 1; }
+.lab { font-size: 24px; font-weight: 500; line-height: 1.25; text-transform: uppercase; letter-spacing: 3px; }
+.acc { color: var(--pink-lt); }
+section.paper .acc, section.cream .acc, section.sky .acc { color: var(--pink); }
+section.pink .acc { color: var(--paper); }
+.lead { font-size: 40px; font-weight: 500; line-height: 1.25; }
+.body { font-size: 28px; font-weight: 500; line-height: 1.4; }
+.small { font-size: 24px; font-weight: 500; line-height: 1.35; }
+.mute { color: var(--grey); }
+section.paper .mute, section.cream .mute, section.sky .mute { color: var(--grey-deep); }
+section.sky .mute { color: #3E4766; }
+section.pink .mute { color: #FFD9EA; }
+.foot { position: absolute; left: 96px; bottom: 56px; width: 1300px; font-size: 24px; font-weight: 500; line-height: 1.2; color: var(--grey); }
+.pg { position: absolute; left: 1704px; bottom: 56px; width: 120px; text-align: right; font-size: 24px; font-weight: 500; line-height: 1.2; color: var(--grey); }
+section.paper .foot, section.paper .pg, section.cream .foot, section.cream .pg { color: var(--grey-deep); }
+section.sky .foot, section.sky .pg { color: #3E4766; }
+section.pink .foot, section.pink .pg { color: #FFD9EA; }
+.col { display: flex; flex-direction: column; }
+.row { display: flex; flex-direction: row; }
+.g8 { gap: 8px; } .g12 { gap: 12px; } .g16 { gap: 16px; } .g20 { gap: 20px; } .g24 { gap: 24px; } .g32 { gap: 32px; } .g40 { gap: 40px; } .g48 { gap: 48px; } .g64 { gap: 64px; }
+.bar { width: 72px; height: 6px; background: var(--pink); border-radius: 3px; }
+section.pink .bar { background: var(--paper); }
+.dot { width: 20px; height: 20px; border-radius: 10px; background: var(--pink); }
+.rule { border-top: 2px solid var(--rule); }
+section.pink .rule { border-top-color: rgba(255,255,255,0.35); }
+.s .rule-d { border-top: 2px solid rgba(255,249,238,0.2); }
+.ph { border: 14px solid var(--cream); border-radius: 22px; box-shadow: 0px 0px 0px 3px var(--ink), 0px 24px 48px rgba(20,16,24,0.22); object-fit: cover; }
+.card { background: var(--cream); border: 3px solid var(--ink); border-radius: 26px; box-shadow: 0px 24px 48px rgba(20,16,24,0.22); }
+.pill { font-size: 24px; font-weight: 500; line-height: 1; text-transform: uppercase; letter-spacing: 2px; padding: 16px 28px 14px; border-radius: 40px; background: var(--ink); color: var(--paper); }
+section.pink .pill { background: var(--paper); color: var(--pink); }
+.tag { font-size: 24px; font-weight: 500; line-height: 1; text-transform: uppercase; letter-spacing: 2px; padding: 10px 18px 8px; border-radius: 30px; border: 2px solid currentColor; }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0px); } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+.in { animation: rise 600ms ease-out both; }
+.in2 { animation: rise 600ms ease-out 180ms both; }
+.in3 { animation: rise 600ms ease-out 360ms both; }
+.fadein { animation: fade 900ms ease-out 120ms both; }
+
+</style>
+</head>
+<body>
+<div id="stage"><div id="deck">
+<section id="cover" class="s" data-transition="fade" style="padding:84px 96px 0px;justify-content:flex-start;align-items:center">
+<div style="position:absolute;left:260px;top:360px;width:1400px;height:900px;background:radial-gradient(closest-side, rgba(255,95,174,0.26), rgba(20,16,24,0))"></div>
+<img src="../../media/ks27/closed-0.webp" alt="A white Kawaii Summit booster pack, Replay 2026" style="position:absolute;left:68px;top:680px;width:345px;height:488px;object-fit:contain;transform:rotate(-14deg)">
+<img src="../../media/ks27/closed-5.webp" alt="A white Kawaii Summit booster pack, PHANTASM" style="position:absolute;left:668px;top:680px;width:345px;height:488px;object-fit:contain;transform:rotate(14deg)">
+<img src="../../media/ks27/closed-1.webp" alt="A white Kawaii Summit booster pack, Meet the Legends" style="position:absolute;left:218px;top:646px;width:345px;height:488px;object-fit:contain;transform:rotate(-7deg)">
+<img src="../../media/ks27/closed-3.webp" alt="A white Kawaii Summit booster pack, Talks" style="position:absolute;left:518px;top:646px;width:345px;height:488px;object-fit:contain;transform:rotate(7deg)">
+<img src="../../media/ks27/closed-2.webp" alt="A white Kawaii Summit booster pack, Play the art" style="position:absolute;left:368px;top:612px;width:345px;height:488px;object-fit:contain;transform:rotate(0deg)">
+<img src="../../media/ks27/pc-0.webp" alt="A Kawaii Summit photo card from 2026, Replay 2026" style="position:absolute;left:930px;top:723px;width:315px;height:441px;object-fit:contain;transform:rotate(-18deg)">
+<img src="../../media/ks27/pc-1.webp" alt="A Kawaii Summit photo card from 2026, Meet the legends" style="position:absolute;left:1055px;top:679px;width:315px;height:441px;object-fit:contain;transform:rotate(-10deg)">
+<img src="../../media/ks27/pc-2.webp" alt="A Kawaii Summit photo card from 2026, Play the art" style="position:absolute;left:1180px;top:657px;width:315px;height:441px;object-fit:contain;transform:rotate(-4deg)">
+<img src="../../media/ks27/pc-3.webp" alt="A Kawaii Summit photo card from 2026, Talks" style="position:absolute;left:1305px;top:657px;width:315px;height:441px;object-fit:contain;transform:rotate(4deg)">
+<img src="../../media/ks27/pc-4.webp" alt="A Kawaii Summit photo card from 2026, Cosplay, art toys, merch" style="position:absolute;left:1430px;top:679px;width:315px;height:441px;object-fit:contain;transform:rotate(10deg)">
+<img src="../../media/ks27/pc-5.webp" alt="A Kawaii Summit photo card from 2026, PHANTASM" style="position:absolute;left:1555px;top:723px;width:315px;height:441px;object-fit:contain;transform:rotate(18deg)">
+<div class="col g16 in" style="width:1728px;align-items:center;text-align:center">
+<p class="lab acc">Inside NFC Summit 2027 · 27 — 29 May · Lisbon</p>
+<h1 class="t" style="font-size:220px;line-height:0.84;text-align:center;width:1728px">Kawaii Summit</h1>
+<p class="lead" style="text-align:center">Trading cards, tournaments, games and the artists who draw them.</p>
+<p class="lab mute" style="text-align:center">The event · 2026 in pictures · your card</p>
+</div>
+<aside>Kawaii Summit is the pop culture hall of NFC Summit. This deck presents the event (what it is, when, where), last year in figures, photos and videos, the 2027 programme, then the card an artist draws with us.</aside>
+</section>
+<section id="nfc" class="s bottom" data-transition="fade" style="padding-bottom:144px">
+<img class="bg" src="../../media/videos-2026/place-totem-et-mur.jpg" data-video="../../media/videos-2026/place-totem-et-mur.mp4" alt="The central plaza of NFC Summit 2026: a digital art totem in front of the pixel portraits of the Wall">
+<div class="shade-l"></div>
+<div class="shade-b"></div>
+<div class="col g40 in" style="width:1500px">
+<p class="lab acc">Sixth edition · 27 — 29 May 2027 · Lisbon</p>
+<h2 class="t t150">This is NFC.</h2>
+<p class="lead">The annual home of digital artists, collectors and builders. Three days, one venue.</p>
+<div class="row in2" style="gap:80px;margin-top:16px"><div class="col g8"><p class="t t64">2,740</p><p class="lab mute">attendees in 2026</p></div><div class="col g8"><p class="t t64">79</p><p class="lab mute">countries</p></div><div class="col g8"><p class="t t64">6M+</p><p class="lab mute">organic impressions</p></div></div>
+</div>
+<aside>NFC Summit is the annual home of digital artists, collectors and builders: three days at the Unicorn Factory in Lisbon. In 2026: 2,740 attendees from 79 countries, more than 6 million organic impressions.</aside>
+</section>
+
+<section id="kawaii" class="s bottom" data-transition="fade" style="padding-bottom:144px">
+<img class="bg" src="../../media/pc/kawaii-poster.jpg" data-video="../../media/videos-2026/salle-kawaii-cartes-et-stamps.mp4" alt="The TCG trades and tournaments hall at NFC Summit 2026, players at the tables">
+<div class="shade-l"></div>
+<div class="shade-b"></div>
+<div class="col g40 in" style="width:1500px">
+<p class="lab acc">Inside NFC</p>
+<h2 class="t t150">Kawaii Summit.<br>Where cards become art.</h2>
+<p class="lead">The hall of NFC where people play, trade and collect.</p>
+<div class="row in2" style="gap:80px;margin-top:16px"><div class="col g8"><p class="t t64">20</p><p class="lab mute">exhibitors in 2026</p></div><div class="col g8"><p class="t t64">3</p><p class="lab mute">card tournaments</p></div><div class="col g8"><p class="t t64">1</p><p class="lab mute">stage of its own</p></div></div>
+</div>
+<aside>Kawaii Summit is the part of NFC dedicated to trading cards and pop culture. In 2026: 20 exhibitors, 3 card tournaments and a stage of its own.</aside>
+</section>
+
+<section id="what" class="s sky" data-transition="fade" style="flex-direction:row;gap:96px">
+<img class="bg" src="../../media/ks27/sky.jpg" alt="A blue sky full of white clouds">
+<div class="sky-veil"></div>
+<div class="col" style="width:720px;justify-content:space-between">
+<p class="lab acc">What it is</p>
+<div class="col g32 in"><h2 class="t t200">Kawaii<br>Summit</h2><p class="lead">The pop culture hall of NFC Summit.</p></div>
+</div>
+<div class="col card in2" style="flex:1;justify-content:flex-end;padding:16px 48px 24px"><div class="row g32" style="padding:24px 0px;align-items:baseline" ><p class="lab acc">01</p><div class="col g8"><h3 class="t t64">The arena</h3><p class="small mute">Card tournaments and trading tables, all weekend.</p></div></div><div class="row g32 rule" style="padding:24px 0px;align-items:baseline"><p class="lab acc">02</p><div class="col g8"><h3 class="t t64">The gallery</h3><p class="small mute">Cards as artworks: originals, giant prints and the artists who sign them.</p></div></div><div class="row g32 rule" style="padding:24px 0px;align-items:baseline"><p class="lab acc">03</p><div class="col g8"><h3 class="t t64">The stage</h3><p class="small mute">Talks, reveals and finals on the Kawaii Stage.</p></div></div><div class="row g32 rule" style="padding:24px 0px;align-items:baseline"><p class="lab acc">04</p><div class="col g8"><h3 class="t t64">The playground</h3><p class="small mute">Gaming stations, arcade machines, art toys and cosplay.</p></div></div></div>
+<p class="foot">NFC Summit 2027 — Kawaii Summit</p>
+<p class="pg">04</p>
+<aside>What Kawaii Summit is: the pop culture hall of NFC Summit, in four parts. The arena: card tournaments and trading tables all weekend (One Piece, Pokémon, Yu-Gi-Oh! and more). The gallery: cards shown as artworks, with originals, giant prints and the artists who sign them. The stage: talks, card reveals and tournament finals on the Kawaii Stage. The playground: gaming stations, arcade machines, art toys and cosplay.</aside>
+</section>
+<section id="where" class="s paper" data-transition="fade" style="flex-direction:row;padding-bottom:140px">
+<img src="../../media/ks27/map-pink.webp" alt="Pencil drawing of the Unicorn Factory site in Beato, the main buildings in pink" style="position:absolute;left:40px;top:160px;width:1130px;height:753px;object-fit:contain">
+<p style="position:absolute;left:435px;top:325px;width:205px;font-size:24px;font-weight:600;line-height:1;text-align:center;padding:10px 0;background:var(--ink);color:var(--paper);border-radius:30px">Art Factory</p>
+<p style="position:absolute;left:656px;top:438px;width:160px;font-size:24px;font-weight:600;line-height:1;text-align:center;padding:10px 0;background:var(--ink);color:var(--paper);border-radius:30px">The Wall</p>
+<p style="position:absolute;left:205px;top:683px;width:190px;font-size:24px;font-weight:600;line-height:1;text-align:center;padding:10px 0;background:var(--ink);color:var(--paper);border-radius:30px">Main stage</p>
+<p style="position:absolute;left:442px;top:765px;width:235px;font-size:24px;font-weight:600;line-height:1;text-align:center;padding:10px 0;background:var(--paper);color:var(--pink);border:3px solid var(--pink);border-radius:30px">Kawaii Summit</p>
+<p style="position:absolute;left:579px;top:548px;width:175px;font-size:24px;font-weight:600;line-height:1;text-align:center;padding:10px 0;background:var(--ink);color:var(--paper);border-radius:30px">FAIR PLAY</p>
+<p style="position:absolute;left:900px;top:347px;width:145px;font-size:24px;font-weight:600;line-height:1;text-align:center;padding:10px 0;background:var(--ink);color:var(--paper);border-radius:30px">Parties</p>
+<p style="position:absolute;left:232px;top:510px;width:175px;font-size:24px;font-weight:600;line-height:1;text-align:center;padding:10px 0;background:var(--ink);color:var(--paper);border-radius:30px">Galleries</p>
+<div style="width:1124px;flex:none"></div>
+<div class="col" style="flex:1;justify-content:space-between">
+<div class="col g20"><p class="lab acc">When and where</p><h2 class="t t120">Lisbon.<br>27 — 29 May.</h2></div>
+<div class="col"><div class="col g8 rule" style="padding:14px 0"><h3 class="t t48">Unicorn Factory, Beato</h3><p class="small mute">A 50,000 m² campus in a former factory, in the east of Lisbon.</p></div><div class="col g8 rule" style="padding:14px 0"><h3 class="t t48">The Kawaii hall</h3><p class="small mute">In the same building as the main stage.</p></div><div class="col g8 rule" style="padding:14px 0"><h3 class="t t48">Thursday to Saturday</h3><p class="small mute">Three days inside NFC Summit: the same doors, the same crowd.</p></div></div>
+</div>
+<p class="foot">NFC Summit 2027 — Kawaii Summit</p>
+<p class="pg">05</p>
+<aside>When and where: Thursday 27 to Saturday 29 May 2027, at the Unicorn Factory in Beato, Lisbon, a 50,000 m² campus. It is the sixth edition of NFC Summit. Kawaii Summit has its own hall, in the same building as the main stage: every NFC visitor walks through it.</aside>
+</section>
+
+<section id="lastyear" class="s bottom" data-transition="fade" style="padding-bottom:110px">
+<img class="bg" src="../../media/ks27/kawaii-stage-salle.jpg" data-video="../../media/ks27/kawaii-stage-salle.mp4" alt="A full room in front of the Kawaii Stage at NFC Summit 2026">
+<div class="shade-l"></div>
+<div class="shade-b"></div>
+<div class="col g24 in" style="width:1600px">
+<p class="lab acc">Kawaii Summit 2026</p>
+<h2 class="t" style="font-size:200px;line-height:0.88;letter-spacing:-4px">Last year<br>in Lisbon.</h2>
+</div>
+<aside>A pause before the figures: the Kawaii Stage during a talk, June 2026.</aside>
+</section>
+
+<section id="figures" class="s cream" data-transition="fade">
+<div class="col g24 in">
+<p class="lab acc">Kawaii Summit 2026 · inside NFC Summit</p>
+<h2 class="t t120">Last year in figures</h2>
+</div>
+<div class="in2" style="display:grid;grid-template-columns:repeat(4, 1fr);row-gap:56px;column-gap:48px"><div class="col g16"><div class="bar"></div><p class="t t150">20</p><p class="lab mute">exhibitors in the hall</p></div><div class="col g16"><div class="bar"></div><p class="t t150">3</p><p class="lab mute">card tournaments</p></div><div class="col g16"><div class="bar"></div><p class="t t150">1</p><p class="lab mute">stage of its own</p></div><div class="col g16"><div class="bar"></div><p class="t t150">3</p><p class="lab mute">days, 4 — 6 June</p></div><div class="col g16"><div class="bar"></div><p class="t t150">2,740</p><p class="lab mute">attendees at NFC Summit</p></div><div class="col g16"><div class="bar"></div><p class="t t150">79</p><p class="lab mute">countries</p></div><div class="col g16"><div class="bar"></div><p class="t t150">6M+</p><p class="lab mute">organic impressions</p></div></div>
+<p class="foot">NFC Summit 2026 final report and ticketing</p>
+<p class="pg">07</p>
+<aside>Last year in figures. Kawaii Summit 2026: 20 exhibitors in the hall, 3 card tournaments, a stage of its own, three days from 4 to 6 June. NFC Summit 2026 as a whole: 2,740 attendees from 79 countries, more than 6 million organic impressions.</aside>
+</section>
+
+<section id="photos" class="s cream" data-transition="fade">
+<img class="ph" src="../../media/ks27/photo-tournament.jpg" alt="Players at a card tournament table" style="position:absolute;left:40px;top:40px;width:520px;height:1000px">
+<img class="ph" src="../../media/ks27/photo-panel.jpg" alt="A panel of five speakers on the Kawaii Stage" style="position:absolute;left:580px;top:40px;width:760px;height:490px">
+<img class="ph" src="../../media/ks27/photo-gaming.jpg" alt="A young player at a gaming station gives a thumbs up" style="position:absolute;left:1360px;top:40px;width:520px;height:490px">
+<img class="ph" src="../../media/ks27/photo-arcade.jpg" alt="Two visitors play a light-button arcade game" style="position:absolute;left:580px;top:550px;width:360px;height:490px">
+<img class="ph" src="../../media/ks27/photo-speaker.jpg" alt="A speaker in front of the Kawaii Stage banner" style="position:absolute;left:960px;top:550px;width:460px;height:490px">
+<img class="ph" src="../../media/ks27/photo-table.jpg" alt="Cards and stamps laid out on an exhibitor table" style="position:absolute;left:1440px;top:550px;width:440px;height:490px">
+<p class="pill" style="position:absolute;left:76px;top:76px">Kawaii Summit 2026 · Lisbon</p>
+<aside>Last year in pictures: the tournament tables, a panel on the Kawaii Stage, the gaming stations, the arcade, a talk, an exhibitor table. Photos: Guillermo Vidal and the NFC team.</aside>
+</section>
+<section id="play" class="s bottom" data-transition="fade" style="padding-bottom:110px">
+<img class="bg" src="../../media/ks27/kawaii-gaming.jpg" data-video="../../media/ks27/kawaii-gaming.mp4" alt="A visitor in a racing simulator seat in the Kawaii hall at NFC Summit 2026">
+<div class="shade-l"></div>
+<div class="shade-b"></div>
+<div class="col g24 in" style="width:1600px">
+<p class="lab acc">Kawaii Summit 2026</p>
+<h2 class="t" style="font-size:200px;line-height:0.88;letter-spacing:-4px">Everyone<br>plays.</h2>
+</div>
+<aside>A pause: the gaming corner of the hall in 2026, a racing seat and the gaming stations behind it.</aside>
+</section>
+
+<section id="programme" class="s sky" data-transition="fade">
+<img class="bg" src="../../media/ks27/sky.jpg" alt="A blue sky full of white clouds">
+<div class="sky-veil"></div>
+<div class="col g24 in"><p class="lab acc">Kawaii Summit 2027 · 27 — 29 May</p><h2 class="t t120">Three days in the hall</h2></div>
+<div class="in2" style="display:grid;grid-template-columns:repeat(3, 1fr);column-gap:48px"><div class="col card" style="padding:28px 28px 36px">
+<img class="ph" src="../../media/ks27/prog-arena.jpg" alt="Players at a card tournament table at Kawaii Summit 2026" style="width:468px;height:290px">
+<p class="lab acc" style="margin-top:32px">The arena</p>
+<h3 class="t t48" style="margin-top:12px">Tournaments</h3>
+<div class="col g8" style="margin-top:20px"><p class="body mute">— One Piece, Pokémon, Yu-Gi-Oh!</p><p class="body mute">— Trading tables all weekend</p><p class="body mute">— Finals on the Kawaii Stage</p></div>
+</div><div class="col card" style="padding:28px 28px 36px">
+<img class="ph" src="../../media/ks27/prog-stage.jpg" alt="A panel on the Kawaii Stage at NFC Summit 2026" style="width:468px;height:290px">
+<p class="lab acc" style="margin-top:32px">The stage</p>
+<h3 class="t t48" style="margin-top:12px">Kawaii Stage</h3>
+<div class="col g8" style="margin-top:20px"><p class="body mute">— Talks and panels</p><p class="body mute">— Card reveals and signings</p><p class="body mute">— Cosplay show</p></div>
+</div><div class="col card" style="padding:28px 28px 36px">
+<img class="ph" src="../../media/ks27/prog-play.jpg" alt="The light buttons of an arcade game in the Kawaii hall" style="width:468px;height:290px">
+<p class="lab acc" style="margin-top:32px">The playground</p>
+<h3 class="t t48" style="margin-top:12px">Games and art</h3>
+<div class="col g8" style="margin-top:20px"><p class="body mute">— Gaming stations and arcade</p><p class="body mute">— Art toys and merch</p><p class="body mute">— Artists at their tables</p></div>
+</div></div>
+<p class="foot">NFC Summit 2027 — Kawaii Summit</p>
+<p class="pg">10</p>
+<aside>The 2027 programme, built on what worked in 2026. The arena: tournaments at the tables all weekend (One Piece, Pokémon, Yu-Gi-Oh! and more), trading tables, and the finals on the Kawaii Stage. The stage: talks and panels, card reveals and signings, a cosplay show. The playground: gaming stations and arcade machines, art toys and merch, artists at their tables. The line-up is announced in spring.</aside>
+</section>
+
+<section id="idea" class="s sky" data-transition="fade">
+<img class="bg" src="../../media/ks27/sky.jpg" alt="A blue sky full of white clouds">
+<div class="sky-veil"></div>
+<div class="card" style="position:absolute;left:1240px;top:150px;transform:rotate(3deg);width:500px;height:700px;flex:none">
+<p class="t" style="position:absolute;left:28px;top:26px;width:300px;font-size:40px;line-height:1">Kawaii Summit</p>
+<p class="lab" style="position:absolute;left:200px;top:28px;width:272px;text-align:right;color:var(--pink)">Unique</p>
+<img src="../../media/ks27/legend-crop.jpg" alt="A pencil sketch of a dragon in a cap, holding cards" style="position:absolute;left:28px;top:80px;width:438px;height:360px;object-fit:cover;border:3px solid var(--ink);border-radius:16px">
+<p class="t" style="position:absolute;left:20px;top:470px;width:454px;text-align:center;font-size:72px;line-height:1">Your character</p>
+<div style="position:absolute;left:60px;top:560px;width:374px;height:2px;background:var(--ink)"></div>
+<p class="small" style="position:absolute;left:20px;top:580px;width:454px;text-align:center;font-size:28px">Your collection</p>
+<p class="lab" style="position:absolute;left:20px;top:630px;width:454px;text-align:center;color:var(--grey-deep)">??? / 100</p>
+</div>
+<p class="lab acc in">01 · Your card</p>
+<div class="col g40 in2" style="width:1060px">
+<h2 class="t t150">Your character.<br>A real card.</h2>
+<p class="lead">Your card game, collection or character becomes a real card, drawn with an artist, unveiled in Lisbon on 27 May 2027.</p>
+</div>
+<p class="foot">NFC Summit 2027 — Kawaii Summit</p>
+<p class="pg">11</p>
+<aside>Your card: one special card for your game, collection or character, made with an artist, unveiled on stage at NFC Summit, Lisbon, on 27 May 2027. Then it lives on: as a numbered edition, with signings on site, as art on the gallery wall, and in the game.</aside>
+</section>
+
+<section id="ways" class="s paper" data-transition="fade">
+<div class="col g24 in"><p class="lab acc">01 · Your card · choose your card</p><h2 class="t t120">Two ways in.</h2></div>
+<div class="row in2" style="gap:96px">
+<div class="row g40" style="width:816px;align-items:flex-end"><img src="../../media/pc/balan.jpg" alt="BALAN, a PHANTASM card by Jeff Aphisit" class="ph" style="width:380px;height:529px;flex:none">
+<div class="col g16" style="width:396px"><p class="t t120 acc">A</p><h3 class="t t48">Enter PHANTASM</h3><p class="body mute">An artist of PHANTASM, the card game by Polygon1993, draws your character into the game.</p></div></div>
+<div class="row g40" style="width:816px;align-items:flex-end"><div class="card" style="position:relative;width:380px;height:532px;flex:none">
+<p class="t" style="position:absolute;left:21px;top:20px;width:228px;font-size:30px;line-height:1">Kawaii Summit</p>
+<p class="lab" style="position:absolute;left:152px;top:21px;width:207px;text-align:right;color:var(--pink)">Unique</p>
+<img src="../../media/ks27/legend-crop.jpg" alt="A pencil sketch of a dragon in a cap, holding cards" style="position:absolute;left:21px;top:61px;width:333px;height:274px;object-fit:cover;border:3px solid var(--ink);border-radius:12px">
+<p class="t" style="position:absolute;left:15px;top:357px;width:345px;text-align:center;font-size:55px;line-height:1">Your character</p>
+<div style="position:absolute;left:46px;top:426px;width:284px;height:2px;background:var(--ink)"></div>
+<p class="small" style="position:absolute;left:15px;top:441px;width:345px;text-align:center;font-size:24px">Your collection</p>
+<p class="lab" style="position:absolute;left:15px;top:479px;width:345px;text-align:center;color:var(--grey-deep)">??? / 100</p>
+</div>
+<div class="col g16" style="width:396px"><p class="t t120 acc">B</p><h3 class="t t48">Your Kawaii Summit special</h3><p class="body mute">An artist of the NFC crew draws the special card of the event with you. Your universe, your style.</p></div></div>
+</div>
+<p class="foot">NFC Summit 2027 — Kawaii Summit</p>
+<p class="pg">12</p>
+<aside>Two ways in. A, enter PHANTASM: your character drawn into PHANTASM, the card game created by the artist Polygon1993 (140 cards, more than 30 artists), then played, collected and exhibited. B, your Kawaii Summit special: an artist of the NFC crew draws the special card of the event with you, a promo card for your own game if you have one.</aside>
+</section>
+
+<section id="card" class="s cream" data-transition="fade">
+<img src="../../media/ks27/sky.jpg" alt="A blue sky full of white clouds" style="position:absolute;left:0px;top:0px;width:640px;height:1080px;object-fit:cover">
+<div style="position:absolute;left:0px;top:0px;width:640px;height:1080px;display:flex;align-items:center;justify-content:center"><img src="../../media/pc/new-world.jpg" alt="NEW WORLD, a PHANTASM card by CA Chou" class="ph" style="height:640px;width:auto"></div>
+<div class="col g16 in" style="margin-left:640px"><p class="lab acc">01 · Your card · Kawaii Summit 2027</p><h2 class="t t150">One card.<br>Three lives.</h2><p class="lead">Enter PHANTASM, or your own Kawaii Summit special.</p></div>
+<div class="in2" style="margin-left:640px;display:grid;grid-template-columns:repeat(3, 1fr);column-gap:40px"><div class="col g8 rule" style="padding-top:20px"><div class="row g12" style="align-items:baseline"><p class="t t120">100</p><p class="t t48">cards</p></div><p class="body mute">Numbered printed cards, and their online twins</p></div><div class="col g8 rule" style="padding-top:20px"><div class="row g12" style="align-items:baseline"><p class="t t120">1</p><p class="t t48">giant</p></div><p class="body mute">Framed and lit, on the gallery wall</p></div><div class="col g8 rule" style="padding-top:20px"><div class="row g12" style="align-items:baseline"><p class="t t120">1</p><p class="t t48">reveal</p></div><p class="body mute">On stage in Lisbon, 27 May 2027</p></div></div>
+<p class="foot" style="left:704px">NFC Summit 2027 — Kawaii Summit</p>
+<p class="pg">13</p>
+<aside>One card, three lives. The card is revealed on stage in Lisbon on 27 May 2027, then it lives as 100 numbered printed cards with their online twins, as one giant print framed and lit on the gallery wall, and in the game. The artist comes to Lisbon for the reveal and the signings; we find the artist, make the card and announce it.</aside>
+</section>
+<section id="end" class="s paper" data-transition="fade" style="padding:96px 96px 0px;justify-content:flex-start;align-items:center">
+<img src="../../media/ks27/dragons.webp" alt="Three pencil-drawn dragons in pink, blue and green, under a rainbow" style="position:absolute;left:560px;top:520px;width:800px;height:557px;object-fit:contain">
+<div class="col g24 in" style="width:1728px;align-items:center">
+<p class="lab acc" style="text-align:center">Kawaii Summit · inside NFC Summit 2027</p>
+<h2 class="t t200" style="text-align:center;width:1728px">See you in Lisbon.</h2>
+<p class="body mute" style="text-align:center">27 — 29 May 2027 · Unicorn Factory, Beato</p>
+<p class="pill">John Karp · john@nonfungibleconference.com · t.me/thejonnkarp</p>
+</div>
+<aside>See you in Lisbon, 27 to 29 May 2027. Contact: John Karp, john@nonfungibleconference.com, t.me/thejonnkarp.</aside>
+</section>
+
+</div></div>
+
+<nav class="v-bar v-top" aria-label="Deck">
+  <span class="v-title">Kawaii Summit · for artists</span>
+</nav>
+<nav class="v-bar v-bottom" aria-label="Slide controls">
+  <button class="v-btn" id="v-prev" type="button" title="Previous (←)" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <span class="v-count" id="v-count" aria-live="polite">1 / 14</span>
+  <button class="v-btn" id="v-next" type="button" title="Next (→)" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <span class="v-sep"></span>
+  <button class="v-btn" id="v-grid" type="button" title="All slides (G)" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><span class="v-hide-sm">Slides</span></button>
+  <button class="v-btn" id="v-notes" type="button" title="Notes (N)" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/></svg><span class="v-hide-sm">Notes</span></button>
+  <a class="v-btn" href="kawaii-summit-artists.pdf" download title="Download the PDF"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span class="v-hide-sm">PDF</span></a>
+  <button class="v-btn" id="v-fs" type="button" title="Full screen (F)" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+</nav>
+<div class="v-progress" id="v-progress"></div>
+
+<aside id="notes" hidden><h4>Notes · what to say</h4><p></p></aside>
+
+<div id="grid" hidden>
+  <div class="g-head"><h2>Kawaii Summit · for artists</h2><button class="v-btn" type="button" data-close>Close · Esc</button></div>
+  <ol><li><button type="button" data-i="0"><img src="thumbs/01.jpg" alt="Slide 1" loading="lazy" width="480" height="270">01</button></li><li><button type="button" data-i="1"><img src="thumbs/02.jpg" alt="Slide 2" loading="lazy" width="480" height="270">02</button></li><li><button type="button" data-i="2"><img src="thumbs/03.jpg" alt="Slide 3" loading="lazy" width="480" height="270">03</button></li><li><button type="button" data-i="3"><img src="thumbs/04.jpg" alt="Slide 4" loading="lazy" width="480" height="270">04</button></li><li><button type="button" data-i="4"><img src="thumbs/05.jpg" alt="Slide 5" loading="lazy" width="480" height="270">05</button></li><li><button type="button" data-i="5"><img src="thumbs/06.jpg" alt="Slide 6" loading="lazy" width="480" height="270">06</button></li><li><button type="button" data-i="6"><img src="thumbs/07.jpg" alt="Slide 7" loading="lazy" width="480" height="270">07</button></li><li><button type="button" data-i="7"><img src="thumbs/08.jpg" alt="Slide 8" loading="lazy" width="480" height="270">08</button></li><li><button type="button" data-i="8"><img src="thumbs/09.jpg" alt="Slide 9" loading="lazy" width="480" height="270">09</button></li><li><button type="button" data-i="9"><img src="thumbs/10.jpg" alt="Slide 10" loading="lazy" width="480" height="270">10</button></li><li><button type="button" data-i="10"><img src="thumbs/11.jpg" alt="Slide 11" loading="lazy" width="480" height="270">11</button></li><li><button type="button" data-i="11"><img src="thumbs/12.jpg" alt="Slide 12" loading="lazy" width="480" height="270">12</button></li><li><button type="button" data-i="12"><img src="thumbs/13.jpg" alt="Slide 13" loading="lazy" width="480" height="270">13</button></li><li><button type="button" data-i="13"><img src="thumbs/14.jpg" alt="Slide 14" loading="lazy" width="480" height="270">14</button></li></ol>
+</div>
+
+<script src="../../assets/viewer.js"></script>
+</body>
+</html>

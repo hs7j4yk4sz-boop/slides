@@ -32,6 +32,10 @@ DECKS = [
          audience='Card games, collections, artists',
          desc='The trading card part of NFC with PHANTASM and Polygon1993: your card made with an artist, from €5,000. Then four more ways in, from a stand at €3,000 to the stage in your name.',
          claude=''),
+    dict(slug='kawaii-summit-artists', mod='ksa', title='Kawaii Summit · for artists',
+         audience='Artists and friends of the event',
+         desc='Kawaii Summit 2027 in the new site design: what it is, Lisbon in May, 2026 in figures and pictures, the programme, and the card an artist draws with us. No prices.',
+         claude='https://claude.ai/artifact/7mFd3xDCRnhoKSf8yZk2rM'),
     dict(slug='ai-residency', mod='ai', title='AI Residency',
          audience='AI labs: image, video, code',
          desc='One hundred NFC artists create with your model for 90 days, then an exhibition in Lisbon. Plus four more formats and the price list.',
@@ -146,10 +150,10 @@ def deck_page(spec, d):
 <meta property="og:title" content="{title} · NFC Summit 2027">
 <meta property="og:image" content="cover.jpg">
 <link rel="icon" href="../../assets/favicon.png">
-{FONTS}
+{getattr(d, 'fonts', FONTS)}
 <link rel="stylesheet" href="../../assets/viewer.css">
 <style>
-{DECK_CSS}
+{getattr(d, 'css', DECK_CSS)}
 </style>
 </head>
 <body>
