@@ -54,6 +54,8 @@ pause_video(d, 'street', 'videos-2026/mur-crane-pixel', 'On The Wall', 'The stre
 
 ## Design rules (from the NFC Summit 2027 design system — keep them)
 
+Exception, on purpose: **Kawaii Summit · for artists** (`src/ksa.py`, slides as HTML in `src/ksa/`) follows the kawaiisummit.com 2027 design instead (Knockout and PP Neue Montreal, sky, pencil dragons, cream frames, white slides allowed), with its own `d.css` and `d.fonts`. The rules below apply to every other deck.
+
 - **Two typefaces only**: Anton (titles, figures) and Space Grotesk (everything else). Nothing under 24 px on a 1920 × 1080 slide.
 - **One idea per slide**: a label, a title, one sentence. The rest goes in the notes.
 - **Slides 2 and 3** of every deck: a 2026 video full frame and one strong sentence.
