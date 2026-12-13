@@ -28,13 +28,14 @@ DECKS = [
          audience='Artists and galleries',
          desc='FAIR PLAY for the artists who build it: how a ride works, the machines, who does what, and the three ways in at NFC Summit, from €250 to €30,000.',
          claude=''),
-    dict(slug='kawaii-summit', mod='ks', title='Kawaii Summit',
-         audience='Card games, collections, artists',
-         desc='The trading card part of NFC with PHANTASM and Polygon1993: your card made with an artist, from €5,000. Then four more ways in, from a stand at €3,000 to the stage in your name.',
+    dict(slug='kawaii-summit', mod='ksp', title='Kawaii Summit',
+         audience='Card games, collections, characters, artists',
+         desc='The hall of card games at NFC: tournaments, trading, cosplay, and the AZUL tile we make with brands and artists. Partners version with the prices: your tile from €5,000, a stand from €3,000, your container from €12,000, the Kawaii Stage. Artists version: the same deck without the prices.',
+         versions=[('Partners', 'kawaii-summit'), ('Artists', 'kawaii-summit-artists')],
          claude=''),
-    dict(slug='kawaii-summit-artists', mod='ksa', title='Kawaii Summit · for artists',
+    dict(slug='kawaii-summit-artists', mod='ksa', home=False, title='Kawaii Summit · for artists',
          audience='Artists and friends of the event',
-         desc='Kawaii Summit 2027 in the new site design: what it is, Lisbon in May, 2026 in figures and pictures, the programme, and the card an artist draws with us. No prices.',
+         desc='Kawaii Summit 2027: what it is, Lisbon in May, 2026 in figures and pictures, the programme, and the AZUL tile an artist draws with us. No prices.',
          claude='https://claude.ai/artifact/7mFd3xDCRnhoKSf8yZk2rM'),
     dict(slug='ai-residency', mod='ai', title='AI Residency',
          audience='AI labs: image, video, code',
@@ -250,7 +251,27 @@ def offers_section(offers):
 </section>'''
 
 
-def hub_page(entries, offers=()):
+def meta_actions(spec, n, counts):
+    """The slide count and buttons of a home page card. A deck in two versions (versions=[(label, slug), …]) gets one row per version."""
+    if not spec.get('versions'):
+        slug = spec['slug']
+        return f'''<p class="meta">{n} slides · speaker notes included</p>
+    <div class="actions">
+      <a class="btn primary" href="decks/{slug}/">Present</a>
+      <a class="btn" href="decks/{slug}/{slug}.pdf" download>PDF</a>
+      <button class="btn" type="button" data-copy="decks/{slug}/">Copy link</button>
+    </div>'''
+    meta = ' · '.join(f'{label} {counts.get(v, "")} slides' for label, v in spec['versions'])
+    rows = ''.join(f'''
+    <div class="actions">
+      <a class="btn primary" href="decks/{v}/">Present · {html.escape(label)}</a>
+      <a class="btn" href="decks/{v}/{v}.pdf" download>PDF</a>
+      <button class="btn" type="button" data-copy="decks/{v}/">Copy link</button>
+    </div>''' for label, v in spec['versions'])
+    return f'<p class="meta">Two versions: {meta} · speaker notes included</p>' + rows
+
+
+def hub_page(entries, offers=(), counts=None):
     # the seven dragons along the bottom of the header, as on the closing slides
     order = [('art-fun-fair', 70), ('kawaii-summit', 70), ('conference', 72), ('ringmaster-hero', 92), ('art-factory', 70), ('hackathon-ai-day', 66), ('parties', 74)]
     dragons = ''.join(f'<img src="{media_url("dragons-2027/dragon-" + k + ".png", "")}" alt="" style="height:{h}%">' for k, h in order)
@@ -269,12 +290,7 @@ def hub_page(entries, offers=()):
     <h2>{html.escape(spec['title'])}</h2>
     <p class="aud">{html.escape(spec['audience'])}</p>
     <p class="desc">{html.escape(spec['desc'])}</p>
-    <p class="meta">{n} slides · speaker notes included</p>
-    <div class="actions">
-      <a class="btn primary" href="decks/{slug}/">Present</a>
-      <a class="btn" href="decks/{slug}/{slug}.pdf" download>PDF</a>
-      <button class="btn" type="button" data-copy="decks/{slug}/">Copy link</button>
-    </div>
+    {meta_actions(spec, n, counts or {})}
     <div class="strip" aria-hidden="true">{strip}</div>
   </div>
 </li>''')
@@ -372,7 +388,7 @@ def main():
         open(os.path.join(ROOT, 'offers', spec['slug'], 'index.html'), 'w').write(offer_page(spec, n))
         offers.append((spec, n))
         print(f"offers/{spec['slug']}/  {n} pages")
-    open(os.path.join(ROOT, 'index.html'), 'w').write(hub_page([e for e in entries if e[0].get('home', True)], [o for o in offers if o[0].get('home', True)]))
+    open(os.path.join(ROOT, 'index.html'), 'w').write(hub_page([e for e in entries if e[0].get('home', True)], [o for o in offers if o[0].get('home', True)], {sp['slug']: len(dd.slides) for sp, dd in entries}))
     json.dump([dict(slug=s['slug'], slides=len(d.slides), title=s['title']) for s, d in entries],
               open(os.path.join(ROOT, 'decks', 'decks.json'), 'w'), ensure_ascii=False, indent=1)
     print('index.html')
