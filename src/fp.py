@@ -31,6 +31,13 @@ vstatement(d, 'lisbon', VID('place-totem-et-mur'), 'In 2027, Lisbon is the city 
 
 credit('lisbon')
 
+# 3 — your model runs every ride (video)
+vstatement(d, 'model', VID('art-factory-c'), 'Let people play<br>with your model.', 'Every ride on the fairground runs on your model. Your LLM, your infrastructure, in the hands of thousands of visitors.',
+      f'The one thing to remember. The AI partner is not a logo on the wall: FAIR PLAY runs on {MODEL} and on its infrastructure. Every ride, every score, every artwork a visitor takes home is produced by that model, live, in front of the public. Thousands of people use it in Lisbon without opening an app or writing a prompt: they play. The next slides show the family the fair belongs to, then how one play works and where the model sits in it.',
+      'Visitors among digital artworks in the Art Factory at NFC Summit 2026')
+
+credit('model')
+
 # 3 — the family
 family = [('1926', 'Calder’s Circus', 'A miniature fair, performed by the artist himself.', ''),
           ('1959', 'Tinguely’s machines', 'Machines that draw. Visitors made 4,000 drawings.', ''),
@@ -43,13 +50,17 @@ d.add('family', sec('family', '', f"""<div class="col g24 in"><p class="lab acc"
 {d.foot(3)}""",
       'FAIR PLAY belongs to a family, and we say so. 1926: Alexander Calder builds his Circus in Paris, a miniature fair he performs himself; it is now at the Whitney Museum. 1959: Jean Tinguely shows his Méta-Matics at Galerie Iris Clert in Paris, machines that draw; visitors make about 4,000 drawings. 1961: Niki de Saint Phalle turns the shooting gallery into painting with her Tirs. 1968: Cybernetic Serendipity, at the ICA in London, the first large exhibition of art made with computers. 1987: Luna Luna, in Hamburg, by André Heller, the first art amusement park, with a carousel by Keith Haring, a Ferris wheel by Jean-Michel Basquiat and a pavilion by Salvador Dalí; restored and shown in Los Angeles in 2023 and New York in 2024. 2026: Dataland opens in Los Angeles as the first museum of AI art. Every ride of ours has an ancestor: the photobooth and the Surrealists’ Photomaton portraits (1929), the wheel and Marcel Duchamp’s roulette bond (1924), the robot portraitist and Tinguely, the arcade and the video games collected by MoMA since 2012. The second line of the slide: play is also where AI grew up. Deep Blue beat Garry Kasparov at chess in 1997; DeepMind’s first results came from Atari games, and AlphaGo beat Lee Sedol at Go in 2016; OpenAI Five beat the world champions at Dota 2 in 2019. For the labs, games are their own history. For the press: to our knowledge, FAIR PLAY is the first art fairground that runs on AI. Sources: Whitney Museum; Wikipedia (Métamatic, Cybernetic Serendipity, Luna Luna); Smithsonian Magazine; The Art Newspaper, 18 June 2026.'))
 
-# 4 — how a ride works (yellow)
-rows = ''.join(f'<div class="row g32 rule" style="padding:24px 0;align-items:baseline"><p class="lab acc">{n}</p><div class="col g8"><h3 class="t t48">{t}</h3><p class="small">{s}</p></div></div>' for n, t, s in [
-      ('01', 'Pay', 'Tap a card or a phone. No app, no account.'), ('02', 'Play', 'Sixty to ninety seconds. A camera watches you.'),
-      ('03', 'Generate', 'AI turns your face and your score into a piece in the artist’s world.'), ('04', 'Win', 'Everyone gets a print. Beat the target for an edition.')])
-statement_light(d, 'how', 'How every ride works', '<span style="display:block;line-height:1">One minute,<br>one artwork</span>', rows,
-      f'Same four beats on every ride. Pay: tap a card or a phone. Play: sixty to ninety seconds, filmed. Generate: {MODEL} turns the player’s photo and performance into a piece in the artist’s style. Win: everyone gets a print, the target score gives an edition, the best score of the day a 1/1. On some rides the edition is digital: an NFT, sent to the player’s wallet or kept for them until they open one. The blockchain stays backstage: it is the receipt that says the piece is yours and the artist is credited. You pay for an artwork, never for a chance: that is the rule of the fair.', 4,
-      sentence='You pay for an artwork, never for a chance.')
+# 4 — how one play works (yellow): the four steps, and where the partner's model sits
+STEPS = [('01', 'Pay', 'Tap a card or a phone at the machine. No app, no account.', '', ''), ('02', 'Play', 'Sixty to ninety seconds of play. A camera films you, the machine keeps your score.', '', ''), ('03', 'Generate', 'Your face and your score go to your model. It makes your artwork, in the artist’s style, in seconds.', 'Made by your model', ' acc'), ('04', 'Win', 'Everyone leaves with a print. Beat the target score for an edition.', '', '')]
+def step(n, t, l, tag, hi):
+    box = 'background:var(--ink);color:var(--yellow);padding:32px 28px' if hi else 'border-top:4px solid var(--ink);padding:28px 0 0'
+    tg = f'<p class="lab" style="border:2px solid var(--yellow);padding:4px 12px 3px;align-self:flex-start;margin-top:8px">{tag}</p>' if tag else ''
+    return f'<div class="col g16" style="{box};box-sizing:border-box;height:100%"><p class="t t64">{n}</p><h3 class="t t64">{t}</h3><p class="body">{l}</p>{tg}</div>'
+d.add('how', sec('how', 'paper', f"""<div class="col g24 in"><p class="lab acc">How one play works</p><h2 class="t t120">Four steps, one artwork</h2></div>
+<div class="in2" style="display:grid;grid-template-columns:repeat(4, 1fr);column-gap:40px;align-items:stretch">{''.join(step(*x) for x in STEPS)}</div>
+<p class="lead">You pay for an artwork, never for a chance.</p>
+{d.foot(4)}""",
+      f'Same four steps on every ride, one minute from start to finish. Pay: tap a card or a phone at the machine, no app, no account. Play: sixty to ninety seconds, filmed by a camera, the machine keeps the score. Generate: this is where the partner comes in. The player’s photo and score are sent to {MODEL}, running on the partner’s infrastructure, which makes the artwork in the artist’s style in a few seconds. Nothing on the fairground is generated by anyone else’s model. Win: everyone gets a print, the target score gives an edition, the best score of the day a 1/1. On some rides the edition is digital: an NFT, sent to the player’s wallet or kept for them until they open one. The blockchain stays backstage: it is the receipt that says the piece is yours and the artist is credited. You pay for an artwork, never for a chance: that is the rule of the fair.'))
 
 # 5 — the machines (cut-outs, no background)
 mach = [('fp/mod-photobooth.png', 'Ten photobooths', 'AI<br>photo<br>booth', 'You step in. The artist’s model remakes your portrait.', 'Concept model of a photo booth in yellow and blue, with a lit sign and an NFC dragon printed on its side'),
@@ -59,9 +70,10 @@ mach = [('fp/mod-photobooth.png', 'Ten photobooths', 'AI<br>photo<br>booth', 'Yo
 mm = ''.join(f'<div class="col g20"><div class="row" style="align-items:flex-start;height:360px"><img src="{d.m(k)}" alt="{a}" style="height:360px;width:auto;flex:none">{screen(sc, style="margin:36px 0 0 -18px")}</div><h3 class="t t48">{t}</h3><p class="body mute">{l}</p></div>' for k, t, sc, l, a in mach)
 d.add('machines', sec('machines', '', f"""<div class="col g24 in"><p class="lab acc">The machines · concept models</p><h2 class="t t120">One artist per machine</h2></div>
 <div class="in2" style="display:grid;grid-template-columns:repeat(4, 1fr);column-gap:40px;align-items:start">{mm}</div>
-<p class="lead">Shown in NFC colours. On yours: your name, your style, your art.</p>
+<p class="lead">Photobooths, arcades, claws, the Oracle: every machine runs on your model.</p>
+<p class="small mute">Concept models in NFC colours. On yours: your name, your style, your art.</p>
 {d.foot(5)}""",
-      f'The fair is made of machines, and each one is signed by an artist. Each has a small screen on its side that says what the AI does. In series: ten photobooths, where the artist’s model remakes your portrait; ten arcades, where your score generates your artwork, so the better you play, the better the piece; ten claws, where you fish for a print that exists only once. Then the signature rides, starting with the Oracle, a fortune-teller cabin where a language and voice model answers behind a curtain. Also planned: a hall of doubles, a robot portraitist, darts, a shooting gallery. One container only in the exhibition. They are shown here in NFC colours, with our dragons: on each one, the sign, the side panel and the curtain take the artist’s name, style and art. A workshop builds them; {TOOLS} run inside. The objects shown are concept models, not built yet, and the screens are illustrations.'))
+      f'The fair is made of machines, and each one is signed by an artist. Each has a small screen on its side that says what the AI does. In series: ten photobooths, where the artist’s model remakes your portrait; ten arcades, where your score generates your artwork, so the better you play, the better the piece; ten claws, where you fish for a print that exists only once. Then the signature rides, starting with the Oracle, a fortune-teller cabin where a language and voice model answers behind a curtain. Also planned: a hall of doubles, a robot portraitist, darts, a shooting gallery. One container only in the exhibition. They are shown here in NFC colours, with our dragons: on each one, the sign, the side panel and the curtain take the artist’s name, style and art. A workshop builds them; every one of them, photobooths, arcades, claws and the Oracle, runs on {MODEL} and its infrastructure. The objects shown are concept models, not built yet, and the screens are illustrations.'))
 
 # 6 — breath (video)
 pause_video(d, 'builders', VID('art-factory-b'), 'Who builds them', 'The artists.',
@@ -165,7 +177,7 @@ d.add('close', sec('close', 'bottom', f'''{video(d, VID('mur-crane-pixel'), 'A g
 
 credit('close', 'Filmed at NFC Summit 2026, Lisbon · mural: XCOPY, The Doomed')
 
-SECTIONS = {"idea": {"description": "What FAIR PLAY is, why Lisbon in 2027, and the family it belongs to.", "start": "cover"},
+SECTIONS = {"idea": {"description": "What FAIR PLAY is, why Lisbon in 2027, the partner’s model behind every ride, and the family it belongs to.", "start": "cover"},
             "rides": {"description": "How a ride works and the machines.", "start": "how"},
             "artists": {"description": "Three dream matches and the artists of the NFC network.", "start": "builders"},
             "partner": {"description": "The calendar, the audience in millions, what a partner gets, four ways in with their prices and the contact.", "start": "year"}}

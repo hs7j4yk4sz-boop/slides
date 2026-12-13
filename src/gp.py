@@ -45,8 +45,8 @@ d.add('worlds', sec('worlds', '', f'''<div class="col g24 in"><p class="lab acc"
 <div class="in2" style="display:grid;grid-template-columns:repeat(3, 1fr);column-gap:64px;row-gap:56px">{cells}</div>
 {d.foot(8)}''', 'The six worlds of the site, each with its crossover. The containers now live in the On The Wall story (slide 4).'))
 nm = lambda name, tag: f'<span class="acc" style="display:block;line-height:1;margin-bottom:12px">{name}</span><span style="display:block;line-height:1">{tag}</span>'
-divider(d, 'fair', '', 'art-fun-fair', 'World 01 · Art × Play', nm('FAIR PLAY', 'Play the art.'), 'A fairground where artists build the rides: a screen, a score, a print to take home.',
-      'Every stand is an Artistic Digital Activation: play, win, keep. Photobooths, arcades, claws and shooting stands designed by artists.', 'The FAIR PLAY dragon, riso-printed in yellow and blue', 9)
+divider(d, 'fair', '', 'art-fun-fair', 'World 01 · Art × Play', nm('FAIR PLAY', 'Play the art.'), 'The main art exhibition of NFC 2027: a fairground where artists build the rides. A screen, a score, a print to take home.',
+      'FAIR PLAY is the main art exhibition of NFC Summit 2027. Every stand is an Artistic Digital Activation: play, win, keep. Photobooths, arcades, claws and shooting stands designed by artists.', 'The FAIR PLAY dragon, riso-printed in yellow and blue', 9)
 world(d, 'kawaii', VID('salle-kawaii-cartes-et-stamps'), 'World 02 · Cards × Art', nm('Kawaii Summit', 'Where cards become art.'), 'Tournaments on the tables, the card as an artwork on the walls.',
       'Kawaii Summit 2026: 20 exhibitors, 3 TCG tournaments, its own stage. Trading floors next to drawing tables. Collectors of ten and collectors of forty, trading with each other.', 'The Kawaii Summit hall in 2026: card sellers, game tables and tournaments', 10)
 world(d, 'conference', PH('scene-speakeuse'), 'World 03 · Ideas × Action', nm('Conference', 'One day to think. One day to listen.'), 'Day one, working groups. Day two, the symposium and the big names.',
@@ -73,10 +73,6 @@ stage(d, 'stage', '2027 · our fifth anniversary', 'Just wait until you see what
 pstatement(d, 'lisbon', PH('terrasse-tage-fete'), 'The city was already here', 'Artists, founders and collectors moved to Lisbon before anyone called it a scene.',
       'The festival did not import an audience: it set a date for the one living here. A former factory in Beato holds the programme. The city holds the rest: studios, rooftops, the river at four in the morning. Nobody stays a stranger in a walkable city.',
       'A rooftop party above the Tagus during NFC Summit 2026', 18)
-reasons = [('01', 'You meet the people you only knew online'), ('02', 'You see ideas before they become trends'), ('03', 'You leave with something started')]
-rr = ''.join(f'<div class="row g32 rule" style="padding:28px 0;align-items:baseline"><p class="lab acc">{n}</p><h3 class="t t64">{t}</h3></div>' for n, t in reasons)
-statement_light(d, 'comeback', 'Why people come back', 'Three days people keep', rr,
-      '01 — Years of messages, one handshake. It changes how you work with them afterwards. 02 — The work shown in May is the work everyone quotes in November. 03 — A project, a friendship, a collaboration. Usually all three, decided on a staircase.', 19)
 d.add('partner', sec('partner', '', f'''<div class="col in" style="width:1500px">
 <p class="lab acc" style="margin-bottom:56px">Partner with NFC</p>
 <p class="t" style="font-size:320px;line-height:0.62;height:160px;color:var(--yellow)">“</p>
@@ -93,4 +89,4 @@ closing(d, 'close', '27 — 29 May 2027 · Unicorn Factory, Beato, Lisbon', 'See
 SECTIONS = {"idea": {"description": "What NFC Summit is, what it believes, and why it already lives before May.", "start": "cover"},
             "proof": {"description": "The 2026 edition in figures and in the words of people who came.", "start": "definition"},
             "worlds": {"description": "The six worlds of the site, one page each.", "start": "worlds"},
-            "practical": {"description": "The venue, the three days, Lisbon, and why people come back.", "start": "venue"}}
+            "practical": {"description": "The venue, the three days and Lisbon.", "start": "venue"}}
