@@ -70,7 +70,7 @@ pause_video(d, 'ways', VID('art-factory-rez-de-chaussee'), 'Our partners fund th
 credit('ways')
 cut = lambda k, sc, h=560: f'<div class="row" style="align-items:flex-start"><img src="{d.m(k)}" alt="" style="height:{h}px;width:auto;flex:none">{screen(sc, 150, 30, "margin:56px 0 0 -18px")}</div>'
 four = '<div style="display:grid;grid-template-columns:auto auto;gap:28px 36px;justify-items:center;align-items:end">' + ''.join(f'<img src="{d.m(k)}" alt="" style="height:300px;width:auto">' for k in ['fp/mod-photobooth.png', 'fp/mod-arcade.png', 'fp/mod-claw.png', 'fp/mod-oracle.png']) + '</div>'
-EARLY = 'Early-bird price until 31 December, excl. VAT'
+EARLY = 'Early-bird price until 31 January, excl. VAT'
 visual_offer(d, 'shared', cut('fp/mod-arcade.png', 'Play<br>to<br>art'), 'For artists · 1 of 3', 'Shared attraction', 'The easy way in: your art inside a machine you share with other artists',
       [('1', 'machine', 'Your world on a machine shared with other artists'), ('50/50', 'plays', 'The revenue of your plays, shared with NFC'),
        ('3', 'days', 'Thursday to Saturday. We run the machine')],
@@ -80,16 +80,16 @@ visual_offer(d, 'shared', cut('fp/mod-arcade.png', 'Play<br>to<br>art'), 'For ar
 visual_offer(d, 'dedicated', cut('fp/mod-photobooth.png', 'AI<br>photo<br>booth', 480), 'For artists and galleries · 2 of 3', 'Your own ride', 'A stand in your name: we bring the machine, you bring the world',
       [('2 m²', 'stand', 'A 1 × 2 m stand, a claw, an arcade or a photobooth'), ('100%', 'yours', 'Every play, and every work you sell at your stand'),
        ('Your', 'price', 'You set the price of a play. Prints included')],
-      '€3,000', 'Bronze', 'Bronze',
+      '€5,000', 'Bronze', 'Bronze',
       ['Logo: website and sponsor wall', 'Shared post on social media', '6 three-day passes', '10 codes at −50%'],
-      'Your own ride, €3,000, Bronze sponsor of NFC Summit 2027: your own 1 × 2 m stand dressed in your world, one machine built on our base (a claw, an arcade or a photobooth). You set the price of a play and keep 100% of it. You can also sell your works and editions at your stand: 100% yours. Colour prints are included, and your best score wins a 1/1. Bronze perks: your logo on the website and on the sponsor wall, 6 three-day passes, 10 codes at −50% for your community, a shared post on social media.', cta=EARLY)
+      'Your own ride, €5,000, Bronze sponsor of NFC Summit 2027: your own 1 × 2 m stand dressed in your world, one machine built on our base (a claw, an arcade or a photobooth). You set the price of a play and keep 100% of it. You can also sell your works and editions at your stand: 100% yours. Colour prints are included, and your best score wins a 1/1. Bronze perks: your logo on the website and on the sponsor wall, 6 three-day passes, 10 codes at −50% for your community, a shared post on social media.', cta=EARLY)
 visual_offer(d, 'presenting', four, 'For brands · 3 of 3', 'Presenting partner', '“FAIR PLAY at NFC Summit, presented by you”. One brand only',
       [('3', 'days', 'The fair at NFC Summit, 27 to 29 May, in your name'), ('All', 'signage', 'On the fair, the agenda, Luma and the posts'),
        ('10', 'minutes', 'On the main stage')],
       '€30,000', 'Platinum · 1 partner', 'Platinum',
       ['Logo: website and sponsor wall', '4 posts and 1 video', 'Dedicated email', '20 three-day passes', '8 VIP passes', '40 codes at −50%', '10-minute talk, main stage', 'Category exclusivity on the fair'],
       'Presenting partner, €30,000, Platinum sponsor, one brand only: “FAIR PLAY at NFC Summit, presented by you”, for the three days of the festival, 27 to 29 May, on the signage of the fair, the agenda, Luma and the posts. Category exclusivity on the fair during NFC Summit. Platinum perks: logo on the website and the sponsor wall, 4 posts and 1 video, a dedicated email, 20 three-day passes, 8 VIP passes, 40 codes at −50%, a 10-minute talk on the main stage. The season of FAIR PLAY, online from January and in Lisbon from May to November, is a separate partnership: see the FAIR PLAY season deck. Bigger machines, like a shooting gallery or paintball, or a ride built by an artist in your brand’s world: on request.', cta=EARLY)
-closing(d, 'close', 'FAIR PLAY · NFC Summit 2027', 'Build a ride', ['Early-bird prices until 31 December, excl. VAT. From 1 January, every price goes up by 25%.'],
+closing(d, 'close', 'FAIR PLAY · NFC Summit 2027', 'Build a ride', ['Early-bird prices until 31 January, excl. VAT. From 1 February, every price goes up by 25%.'],
       'Next step: tell us which way in you want. We confirm what is left and send the contract. The fair is open the three days of NFC Summit, Thursday 27 to Saturday 29 May, on the central plaza in Beato.', contact='John Karp · john@nonfungibleconference.com · t.me/thejonnkarp')
 SECTIONS = {"fair": {"description": "The fair: where it is and the family it belongs to.", "start": "cover"},
             "machines": {"description": "The machines and who does what.", "start": "how"},

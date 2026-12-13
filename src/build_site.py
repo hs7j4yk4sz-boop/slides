@@ -22,7 +22,7 @@ DECKS = [
          claude='https://claude.ai/artifact/PyY8ZiYEzwmsxWSxPL2YTT'),
     dict(slug='fair-play', mod='fp', title='FAIR PLAY',
          audience='AI labs, sponsors, press',
-         desc='An art fairground that runs on AI, from May to November 2027: its family in art history, the rides, the artists, the year in Lisbon, what a partner gets and four ways in, from €30,000, each made to measure.',
+         desc='An art fairground that runs on AI, from May to November 2027: its family in art history, the rides, the artists, the year in Lisbon, what a partner gets, and a few deals we can build together, each made to measure: budgets from €20,000 to €200,000.',
          claude=''),
     dict(slug='art-fun-fair', mod='aff', title='FAIR PLAY · Build a ride',
          audience='Artists and galleries',
@@ -37,7 +37,7 @@ DECKS = [
          audience='Artists and friends of the event',
          desc='Kawaii Summit 2027: what it is, Lisbon in May, 2026 in figures and pictures, the programme, and the AZUL tile an artist draws with us. No prices.',
          claude='https://claude.ai/artifact/7mFd3xDCRnhoKSf8yZk2rM'),
-    dict(slug='ai-residency', mod='ai', title='AI Residency',
+    dict(slug='ai-residency', mod='ai', home=False, title='AI Residency',
          audience='AI labs: image, video, code',
          desc='One hundred NFC artists create with your model for 90 days, then an exhibition in Lisbon. Plus four more formats and the price list.',
          claude=''),
@@ -45,14 +45,6 @@ DECKS = [
          audience='Postal services and digital stamp issuers',
          desc='The digital stamp corner, sixth edition: the place, the 27 May meetup, the turnkey booth.',
          claude='https://claude.ai/artifact/BRmKeS1PLUSXbYPYccMKp1'),
-    dict(slug='artist-cards', home=False, old=True, mod='ac', title='NFC Artist Cards — Kawaii × PHANTASM',
-         audience='Artists invited to draw a card',
-         desc='A PHANTASM card drawn with Polygon1993: a numbered edition, a giant on the wall, revealed on stage on 27 May.',
-         claude='https://claude.ai/artifact/SJKvtPbYDA2RSVChtMvYmj'),
-    dict(slug='collection-cards', home=False, old=True, mod='cc', title='NFC Collection Cards',
-         audience='NFT and PFP collections',
-         desc='A card for your collection: two ways in, three lives, the revenue split and the timeline.',
-         claude='https://claude.ai/artifact/Y6P6MjqFHPssV83iATjxBR'),
     dict(slug='street-activations', home=False, old=True, mod='sa', title='NFC Street Activations — On The Wall',
          audience='Sponsors, galleries, platforms, communities',
          desc='The walls of the festival: the flagship mural, the artist murals, the community houses, the PFP and Name walls.',
@@ -72,8 +64,8 @@ OFFERS = [
     dict(slug='attractions', home=False, moved='../../decks/art-fun-fair/', title='Attractions', audience='Artists who want to build a ride',
          desc='How every machine works, the three to start with, the wild ones, who does what, and the two ways in.',
          claude='https://claude.ai/artifact/TQDjVcmtETSZEg1h6xExQf'),
-    dict(slug='kawaii-summit', home=False, title='Kawaii Summit', audience='Card games, collections and characters',
-         desc='Your card, made with an artist and sold together: four ways to sell it, two ways in, the split.',
+    dict(slug='kawaii-summit', home=False, moved='../../decks/kawaii-summit/', title='Kawaii Summit', audience='Card games, collections and characters',
+         desc='Replaced by the Kawaii Summit deck (Partners version).',
          claude='https://claude.ai/artifact/S5uQG7teB1fPz1YtVEG8q4'),
     dict(slug='stands', home=False, moved='../catalogue/nfc27-catalogue.pdf', title='Stands', audience='Brands with a product to show and sell',
          desc='The four stand levels. Replaced by the stands page of the catalogue.',
@@ -244,7 +236,7 @@ def offers_section(offers):
   <div class="offers-head">
     <p class="lab">Vertical · for partners</p>
     <h2 id="offers-t">Business</h2>
-    <p class="lead">One PDF per business, with prices excl. VAT. Send the catalogue first, then the PDF of the business they want. Early-bird prices until 31 December.</p>
+    <p class="lead">One PDF per business, with prices excl. VAT. Send the catalogue first, then the PDF of the business they want. Early-bird prices until 31 January.</p>
   </div>
   <ol class="offers">{''.join(cards)}
   </ol>
