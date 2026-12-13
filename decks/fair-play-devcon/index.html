@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>FAIR PLAY · Village Underground · NFC Summit 2027</title>
+<meta property="og:title" content="FAIR PLAY · Village Underground · NFC Summit 2027">
+<meta property="og:image" content="cover.jpg">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300..700&display=swap">
+<link rel="stylesheet" href="../../assets/viewer.css">
+<style>
+:root {
+  --ink: #0B0B0B; --graphite: #1A1A1A; --chalk: #F2F0EB; --grey: #B0ACA2; --grey-deep: #6B685F;
+  --paper: #FFFFFF; --paper-2: #F3F6FF; --rule-paper: #D5DCEE;
+  --yellow: #F6B800; --blue: #1442B2; --ink-blue: #0E2A6E;
+}
+body { font-family: 'Space Grotesk', Arial, sans-serif; }
+section.s { background: var(--ink); color: var(--chalk); padding: 96px 96px 160px; display: flex; flex-direction: column; justify-content: space-between; }
+section.paper { background: var(--paper); color: var(--ink); }
+section.paper2 { background: var(--paper-2); color: var(--ink); }
+section.yellow { background: var(--yellow); color: var(--ink-blue); }
+section.blue { background: var(--blue); color: var(--paper); }
+section.bottom { justify-content: flex-end; }
+.bg { position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px; object-fit: cover; }
+.shade-l { position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px; background: linear-gradient(90deg, rgba(11,11,11,0.9) 0%, rgba(11,11,11,0.55) 45%, rgba(11,11,11,0) 75%); }
+.shade-b { position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px; background: linear-gradient(0deg, rgba(11,11,11,0.92) 0%, rgba(11,11,11,0.45) 40%, rgba(11,11,11,0) 70%); }
+.shade-r { position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px; background: linear-gradient(270deg, rgba(11,11,11,1) 0%, rgba(11,11,11,0.97) 42%, rgba(11,11,11,0.6) 60%, rgba(11,11,11,0) 80%); }
+.shade-dark { position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px; background: linear-gradient(0deg, rgba(11,11,11,0.96) 0%, rgba(11,11,11,0.8) 60%, rgba(11,11,11,0.45) 100%); }
+.t { font-family: 'Anton', Arial, sans-serif; font-weight: 400; text-transform: uppercase; line-height: 0.86; }
+.t200 { font-size: 200px; letter-spacing: -4px; line-height: 0.84; }
+.t168 { font-size: 168px; letter-spacing: -3px; }
+.t150 { font-size: 150px; letter-spacing: -3px; }
+.t120 { font-size: 120px; letter-spacing: -2px; }
+.t112 { font-size: 112px; letter-spacing: -2px; line-height: 0.9; }
+.t88 { font-size: 88px; letter-spacing: -2px; line-height: 0.9; }
+.t64 { font-size: 64px; letter-spacing: -1px; line-height: 0.92; }
+.t48 { font-size: 48px; letter-spacing: -1px; line-height: 0.95; }
+.t36 { font-size: 36px; line-height: 1; }
+section.paper .t, section.paper2 .t { color: var(--ink-blue); }
+.lab { font-size: 26px; font-weight: 600; line-height: 1.2; }
+.acc { color: var(--yellow); }
+section.paper .acc, section.paper2 .acc { color: var(--blue); }
+section.yellow .acc { color: var(--ink-blue); }
+.lead { font-size: 40px; font-weight: 300; line-height: 1.3; }
+.body { font-size: 28px; font-weight: 400; line-height: 1.4; }
+.small { font-size: 24px; font-weight: 400; line-height: 1.35; }
+.mute { color: var(--grey); }
+section.paper .mute, section.paper2 .mute { color: var(--grey-deep); }
+.foot { position: absolute; left: 96px; bottom: 56px; width: 1300px; font-size: 24px; font-weight: 500; line-height: 1.2; color: var(--grey); }
+.pg { position: absolute; left: 1704px; bottom: 56px; width: 120px; text-align: right; font-size: 24px; font-weight: 500; line-height: 1.2; color: var(--grey); }
+section.paper .foot, section.paper .pg, section.paper2 .foot, section.paper2 .pg { color: var(--grey-deep); }
+section.yellow .foot, section.yellow .pg { color: var(--ink-blue); }
+section.blue .foot, section.blue .pg { color: var(--paper); }
+section.yellow .mute { color: #3C4658; }
+section.yellow .rule, section.yellow .rule-d { border-top-color: rgba(14,42,110,0.28); }
+section.yellow .bar, section.yellow .sq, section.yellow .ysq { background: var(--blue); }
+section.yellow .frame { border-color: var(--ink-blue); }
+.col { display: flex; flex-direction: column; }
+.row { display: flex; flex-direction: row; }
+.g8 { gap: 8px; } .g12 { gap: 12px; } .g16 { gap: 16px; } .g20 { gap: 20px; } .g24 { gap: 24px; } .g32 { gap: 32px; } .g40 { gap: 40px; } .g48 { gap: 48px; } .g64 { gap: 64px; }
+.bar { width: 72px; height: 6px; background: var(--yellow); }
+section.paper .bar, section.paper2 .bar { background: var(--blue); }
+.sq { width: 20px; height: 20px; background: var(--yellow); }
+.bsq { width: 12px; height: 12px; background: var(--blue); margin-top: 14px; flex: none; }
+.ysq { width: 12px; height: 12px; background: var(--yellow); margin-top: 14px; flex: none; }
+.rule { border-top: 1px solid var(--rule-paper); }
+.rule-d { border-top: 1px solid #2E2E2E; }
+.panel { position: absolute; left: 880px; top: 96px; width: 3px; height: 824px; background: var(--ink-blue); }
+.frame { border: 2px solid var(--chalk); }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0px); } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+.in { animation: rise 600ms ease-out both; }
+.in2 { animation: rise 600ms ease-out 180ms both; }
+.in3 { animation: rise 600ms ease-out 360ms both; }
+.note { position: absolute; left: 1224px; bottom: 56px; width: 600px; text-align: right; font-size: 24px; font-weight: 500; line-height: 1.2; color: var(--grey); }
+.fairphoto { border: 2px solid var(--ink-blue); border-radius: 18px; box-shadow: 8px 9px 0 #0E2A6E; object-fit: cover; flex: none; }
+.thumb { width: 100%; height: 120px; object-fit: cover; }
+.stub { background: var(--ink); padding: 18px 24px; display: flex; flex-direction: row; justify-content: space-between; align-items: center; }
+.stub .price { color: var(--yellow); font-size: 48px; line-height: 1; }
+.stub .slots { color: var(--chalk); font-size: 24px; font-weight: 500; line-height: 1.2; }
+.offer { display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+.theme { font-size: 36px; font-weight: 300; line-height: 1.3; }
+
+</style>
+</head>
+<body>
+<div id="stage"><div id="deck">
+<section id="cover" class="s bottom" data-transition="fade">
+<img class="bg" src="../../media/devcon/vu-containers-bridge.jpg" alt="Painted containers and two double-decker buses at Village Underground, under the 25 de Abril bridge, Lisbon">
+<div class="shade-l"></div>
+<div class="shade-b"></div>
+<div style="position:absolute;left:96px;top:96px;width:176px;height:100px;overflow:hidden"><img src="../../media/logos-2027/logo-nfc-blanc.png" alt="NFC Summit logo" style="position:absolute;left:-10px;top:-47px;width:196px;height:196px;object-fit:contain"></div>
+<div class="col g32 in" style="width:1500px">
+<p class="lab acc">During Devcon week · by NFC Summit</p>
+<h1 class="t t200">Fair Play</h1>
+<p class="lead">An art expo you can play, three days of talks, three nights out</p>
+<p class="lab">13 — 17 October 2027 · Village Underground, Lisbon</p>
+</div>
+<aside>FAIR PLAY, 13 to 17 October 2027, at Village Underground in Lisbon, during Devcon week. The photo is Village Underground as it stands today.</aside>
+</section>
+<section id="rules" class="s bottom" data-transition="fade" style="padding-bottom:144px">
+<img class="bg" src="../../media/devcon/pixel-skull.jpg" data-video="../../media/devcon/pixel-skull.mp4" alt="A giant pixel skull painted on a facade, filmed by drone at NFC Summit 2026">
+<div class="shade-l"></div>
+<div class="shade-b"></div>
+<div class="col g40 in" style="width:1500px">
+<h2 class="t t150">The future is a game.</h2>
+<p class="lead">Somebody is writing the rules right now.</p>
+</div>
+<p class="note">Footage: NFC Summit, Lisbon 2026</p>
+<aside>The thread of the week. FAIR PLAY is a fun fair made by artists, and it is also a question: who writes the rules, who plays, and what do we play for?</aside>
+</section>
+<section id="human" class="s bottom" data-transition="fade" style="padding-bottom:144px">
+<img class="bg" src="../../media/devcon/plaza-totem.jpg" data-video="../../media/devcon/plaza-totem.mp4" alt="The central plaza of NFC Summit 2026 with a digital art totem">
+<div class="shade-l"></div>
+<div class="shade-b"></div>
+<div class="col g40 in" style="width:1500px">
+<h2 class="t t150">Three days on being human.</h2>
+<p class="lead">The state, AI and culture in the 21st century, discussed in a place built for play.</p>
+</div>
+<p class="note">Footage: NFC Summit, Lisbon 2026</p>
+<aside>Three themed days on the future of the human in the 21st century: the state, AI, culture. Serious talks on stage, the fair all around.</aside>
+</section>
+<section id="format" class="s" data-transition="fade">
+<div class="col g24 in"><p class="lab acc">The format</p><h2 class="t t120">Play. Talk. Party.</h2></div>
+<div class="in2" style="display:grid;grid-template-columns:repeat(3, 1fr);column-gap:48px"><div class="col">
+<img src="../../media/devcon/expo-hall.jpg" alt="An exhibition hall at NFC Summit 2026" style="width:528px;height:300px;object-fit:cover">
+<p class="lab acc" style="margin-top:32px">All day · 11:00 — 23:00</p>
+<h3 class="t t48" style="margin-top:12px">The expo</h3>
+<div class="col g8" style="margin-top:20px"><p class="body mute">— Photobooths, arcades, the Oracle</p><p class="body mute">— Every machine made by an artist</p><p class="body mute">— You leave with a print</p></div>
+</div><div class="col">
+<img src="../../media/devcon/stage-speaker.jpg" alt="A speaker on the main stage of NFC Summit 2026" style="width:528px;height:300px;object-fit:cover">
+<p class="lab acc" style="margin-top:32px">Afternoon · 13:00 — 17:00</p>
+<h3 class="t t48" style="margin-top:12px">The stage</h3>
+<div class="col g8" style="margin-top:20px"><p class="body mute">— One theme a day</p><p class="body mute">— Keynotes and panels</p><p class="body mute">— Builders, artists and thinkers</p></div>
+</div><div class="col">
+<img src="../../media/devcon/dj-palms.jpg" alt="A DJ set under the palm trees at NFC Summit 2026" style="width:528px;height:300px;object-fit:cover">
+<p class="lab acc" style="margin-top:32px">Night · 19:00 — 23:00</p>
+<h3 class="t t48" style="margin-top:12px">The night session</h3>
+<div class="col g8" style="margin-top:20px"><p class="body mute">— Drinks and DJs</p><p class="body mute">— The speakers stay</p><p class="body mute">— Networking among the machines</p></div>
+</div></div>
+<p class="foot">FAIR PLAY · Lisbon, 13 — 17 October 2027 · photos: NFC Summit, Lisbon 2026</p>
+<p class="pg">04</p>
+<aside>Three things under one roof, so everyone finds their reason to come: an immersive, interactive, gamified art expo open all day; a conference stage every afternoon; a night session for networking.</aside>
+</section>
+<section id="place" class="s bottom" data-transition="fade">
+<img class="bg" src="../../media/devcon/vu-terrace.jpg" alt="The terrace of Village Underground looking over the Tagus and the 25 de Abril bridge, Lisbon">
+<div class="shade-l"></div>
+<div class="shade-b"></div>
+<div class="col g32 in" style="width:1300px">
+<p class="lab acc">The place</p>
+<h2 class="t t150">Village Underground</h2>
+<p class="lead">Containers, double-decker buses and a terrace over the Tagus in Alcântara, a short walk from the Lisbon Congress Centre, home of Devcon IX.</p>
+</div>
+<p class="foot">FAIR PLAY · Lisbon, 13 — 17 October 2027</p>
+<p class="pg">05</p>
+<aside>Village Underground Lisboa sits next to the Carris museum in Alcântara: a courtyard, containers, two buses, an indoor warehouse, a bar and a restaurant. Devcon IX takes place at the CCL, the Lisbon Congress Centre, 12 to 14 October 2027.</aside>
+</section>
+<section id="inside" class="s" data-transition="fade">
+<div class="col g24 in"><p class="lab acc">Inside · the warehouse · 150 m², up to 400 standing</p><h2 class="t t120">Talks by day. Parties by night.</h2></div>
+<div class="in2" style="display:grid;grid-template-columns:repeat(2, 1fr);column-gap:48px">
+<div class="col g20"><img src="../../media/devcon/vu-warehouse-talk.jpg" alt="A speaker on stage in front of a packed audience in the Village Underground warehouse" style="width:840px;height:470px;object-fit:cover"><h3 class="t t48">The conference</h3><p class="body mute">Keynotes and panels, 13:00 — 17:00</p></div>
+<div class="col g20"><img src="../../media/devcon/vu-warehouse-empty.jpg" alt="The empty Village Underground warehouse with a red and white checkerboard floor" style="width:840px;height:470px;object-fit:cover"><h3 class="t t48">The night session</h3><p class="body mute">Drinks and DJs, 19:00 — 23:00</p></div>
+</div>
+<p class="foot">FAIR PLAY · Lisbon · photos: Village Underground Lisboa</p>
+<p class="pg">06</p>
+<aside>The indoor warehouse of Village Underground: conference in the afternoon, the night session after. Capacity from venue listings: 150 m², 400 standing; seated capacity to be confirmed with the venue.</aside>
+</section>
+<section id="outside" class="s bottom" data-transition="fade">
+<img class="bg" src="../../media/devcon/vu-courtyard-crowd.jpg" alt="A crowd in the outdoor courtyard of Village Underground, next to the bar">
+<div class="shade-l"></div>
+<div class="shade-b"></div>
+<div class="col g32 in" style="width:1300px">
+<p class="lab acc">Outside · the courtyard</p>
+<h2 class="t t150">The fair, in the open air</h2>
+<p class="lead">Containers, double-decker buses, the bar and the terrace: the expo and the crowd, all day long.</p>
+</div>
+<p class="foot">FAIR PLAY · Lisbon · photo: Village Underground Lisboa</p>
+<p class="pg">07</p>
+<aside>The outdoor courtyard is where the expo, the bar and the crowd live between talks and at night.</aside>
+</section>
+<section id="expo" class="s yellow" data-transition="fade" style="flex-direction:row;gap:72px">
+<div class="col" style="flex:1;justify-content:space-between">
+<div class="col g20 in"><p class="lab acc">The expo · FAIR PLAY</p><h2 class="t t120">Art you can play</h2></div>
+<div class="col in2"><div class="col g8 rule" style="padding:16px 0"><h3 class="t t48">Art exhibitions</h3><p class="body mute">Artist containers, painted and filled by artists of the scene</p></div><div class="col g8 rule" style="padding:16px 0"><h3 class="t t48">Photobooths</h3><p class="body mute">An artist’s world, a portrait to take home</p></div><div class="col g8 rule" style="padding:16px 0"><h3 class="t t48">Arcades and the Oracle</h3><p class="body mute">Play well, win the artwork</p></div><div class="col g8 rule" style="padding:16px 0"><h3 class="t t48">Special activations</h3><p class="body mute">Your brand’s own machine or experience, built with an artist</p></div></div>
+</div>
+<img class="fairphoto" src="../../media/devcon/vu-container-dream.jpg" alt="A black painted container with the word DREAM, stacked between other containers and trees at Village Underground, Lisbon" style="width:760px;height:800px">
+<p class="foot">FAIR PLAY · Lisbon, 13 — 17 October 2027</p>
+<p class="pg">08</p>
+<aside>FAIR PLAY is a fun fair made by artists: every machine is an artwork you play with, and every game ends with a print. The photo shows a container at Village Underground today; the FAIR PLAY machines and containers arrive in 2027.</aside>
+</section>
+<section id="pause" class="s" data-transition="fade">
+<img src="../../media/dragons-2027/dragon-art-fun-fair.webp" alt="The Art Fun Fair dragon, riso-printed in yellow and blue" style="position:absolute;left:823px;top:190px;width:897px;height:1000px;object-fit:contain">
+<div class="col g24 in" style="position:absolute;left:96px;top:0px;width:820px;height:1080px;justify-content:center">
+<p class="lab acc">One venue, two moods</p>
+<h2 class="t" style="font-size:150px;line-height:0.92;letter-spacing:-3px">Serious on stage. Playful everywhere else.</h2>
+</div>
+<aside>A breather before the programme. The stage carries the big questions; the fair around it keeps everyone playing.</aside>
+</section>
+<section id="programme" class="s" data-transition="fade">
+<div class="col g24 in"><p class="lab acc">One theme a day</p><h2 class="t t120">The agenda</h2></div>
+<div class="in2" style="display:grid;grid-template-columns:repeat(4, 1fr);column-gap:40px"><div class="col g16 rule-d" style="padding-top:28px"><p class="lab acc">Tue 12 October</p><h3 class="t t64">New rules</h3><p class="theme acc">The future of the state</p><div class="col g8"><p class="small mute">— Network states and pop-up cities</p><p class="small mute">— Privacy and digital sovereignty</p><p class="small mute">— Governance in a time of crisis</p></div></div><div class="col g16 rule-d" style="padding-top:28px"><p class="lab acc">Thu 14 October</p><h3 class="t t64">New players</h3><p class="theme acc">Humans in the age of AI</p><div class="col g8"><p class="small mute">— AI agents onchain</p><p class="small mute">— Identity and proof of personhood</p><p class="small mute">— Work, creativity and ownership</p></div></div><div class="col g16 rule-d" style="padding-top:28px"><p class="lab acc">Fri 15 October</p><h3 class="t t64">Your day</h3><p class="theme acc">Open for a partner</p><div class="col g8"><p class="small mute">— Bring your theme</p><p class="small mute">— We build the programme</p><p class="small mute">— Your name on the day</p></div></div><div class="col g16 rule-d" style="padding-top:28px"><p class="lab acc">Sat 16 October</p><h3 class="t t64">New games</h3><p class="theme acc">The future of culture</p><div class="col g8"><p class="small mute">— Digital art, NFTs and collectibles</p><p class="small mute">— Gaming, trading cards and kawaii</p><p class="small mute">— Memes, degens and onchain culture</p></div></div></div>
+<div class="col g8 in3"><p class="lab">Every day · expo 11:00 — 23:00 · stage 13:00 — 17:00 · night session 19:00 — 23:00</p></div>
+<p class="foot">FAIR PLAY · Lisbon, October 2027</p>
+<p class="pg">10</p>
+<aside>Four themed days. 12 October: New rules, the future of the state. 14 October: New players, humans in the age of AI. 15 October: a day open for a partner, who brings the theme. 16 October: New games, the future of culture.</aside>
+</section>
+<section id="why" class="s yellow" data-transition="fade">
+<div class="col g24 in"><p class="lab acc">Devcon IX · 12 — 14 October 2027 · Lisbon Congress Centre</p><h2 class="t t120">Ethereum comes to Lisbon</h2></div>
+<div class="in2" style="display:grid;grid-template-columns:repeat(4, 1fr);column-gap:48px"><div class="col g16"><div class="bar"></div><p class="t t112">14 000+</p><p class="lab mute">Attendees, Devconnect Buenos Aires 2025</p></div><div class="col g16"><div class="bar"></div><p class="t t112">500+</p><p class="lab mute">Side events, Devconnect Buenos Aires 2025</p></div><div class="col g16"><div class="bar"></div><p class="t t112">167</p><p class="lab mute">Side events listed, Devcon 8 Mumbai 2026</p></div><div class="col g16"><div class="bar"></div><p class="t t112">36 000+</p><p class="lab mute">Registrations on the 96 Mumbai events with a public count</p></div></div>
+<p class="lead in3">The side events are where the week happens.</p>
+<p class="foot">Sources: Ethereum Foundation, Devconnect 2025 recap · Luma calendars of Devcon 8, counted December 2026</p>
+<p class="pg">11</p>
+<aside>Devcon IX is announced for 12 to 14 October 2027 at the CCL on devcon.org (the first announcement said 11 to 13). Buenos Aires figures come from the Ethereum Foundation recap of Devconnect 2025. Mumbai figures are our own count of the two Luma calendars: 167 side events, 96 of them with a public counter, about 36,100 registrations in total. Registrations are not attendance.</aside>
+</section>
+<section id="nfc" class="s" data-transition="fade">
+<img class="bg" src="../../media/devcon/plaza-visitors.jpg" alt="Visitors on the central plaza of NFC Summit 2026 in Lisbon">
+<div class="shade-dark"></div>
+<div class="col g24 in">
+<p class="lab acc">Who is behind it · five editions in Lisbon, the sixth in May 2027</p>
+<h2 class="t t120">Made by NFC Summit</h2>
+</div>
+<div class="in2" style="display:grid;grid-template-columns:repeat(3, 1fr);row-gap:56px;column-gap:48px"><div class="col g16"><div class="bar"></div><p class="t t112">2 740</p><p class="lab mute">Visitors</p></div><div class="col g16"><div class="bar"></div><p class="t t112">79</p><p class="lab mute">Countries</p></div><div class="col g16"><div class="bar"></div><p class="t t112">150+</p><p class="lab mute">Speakers</p></div><div class="col g16"><div class="bar"></div><p class="t t112">200+</p><p class="lab mute">Artists exhibited</p></div><div class="col g16"><div class="bar"></div><p class="t t112">75</p><p class="lab mute">Sponsors</p></div><div class="col g16"><div class="bar"></div><p class="t t112">30+</p><p class="lab mute">Side events</p></div></div>
+<p class="foot">Source: NFC Summit 2026 final report</p>
+<p class="pg">12</p>
+<aside>NFC Summit is the Digital Pop Culture Festival, held in Lisbon every year. All figures come from the final report of the 2026 edition.</aside>
+</section>
+<section id="offers" class="s yellow" data-transition="fade">
+<div class="col g24 in"><p class="lab acc">Three ways in</p><h2 class="t t120">Make a day yours</h2></div>
+<div class="in2" style="display:grid;grid-template-columns:repeat(3, 1fr);column-gap:40px"><div class="offer"><div class="col g16"><img class="thumb" src="../../media/devcon/stage-speaker.jpg" alt="A speaker on stage at NFC Summit 2026"><h3 class="t t64">Day lead</h3><div class="col g8"><p class="small">— The day, presented by you</p><p class="small">— Opening keynote and two stage slots</p><p class="small">— You host the night session</p><p class="small">— Your brand inside and outside</p><p class="small">— A FAIR PLAY machine in your colours</p><p class="small">— Guest list, photo and video content</p></div></div><div class="stub"><p class="t price">30 000 €</p><p class="slots">One per day</p></div></div><div class="offer"><div class="col g16"><img class="thumb" src="../../media/devcon/expo-hall.jpg" alt="An exhibition hall at NFC Summit 2026"><h3 class="t t64">Day partner</h3><div class="col g8"><p class="small">— One talk or one panel seat</p><p class="small">— Your logo on the day</p><p class="small">— Ten guests on the list</p></div></div><div class="stub"><p class="t price">7 500 €</p><p class="slots">Three per day</p></div></div><div class="offer"><div class="col g16"><img class="thumb" src="../../media/devcon/dj-palms.jpg" alt="A DJ set at NFC Summit 2026"><h3 class="t t64">Night host</h3><div class="col g8"><p class="small">— The night session in your name</p><p class="small">— Your brand on the bar</p><p class="small">— A welcome word</p><p class="small">— Your guest list</p></div></div><div class="stub"><p class="t price">10 000 €</p><p class="slots">One per night</p></div></div></div>
+<p class="foot">FAIR PLAY · Lisbon, 13 — 17 October 2027 · prices excl. VAT</p>
+<p class="pg">13</p>
+<aside>We keep the theme and the programme, book the speakers, fill the room and produce the day. The day lead puts its name on it. Each themed day has one lead, up to three partners and one night host.</aside>
+</section>
+<section id="close" class="s" data-transition="fade" style="justify-content:flex-start;padding-bottom:0px">
+<img src="../../media/dragons-2027/dragon-art-fun-fair.webp" alt="" style="position:absolute;left:0px;top:740px;width:341px;height:380px;object-fit:contain">
+<img src="../../media/dragons-2027/dragon-kawaii-summit.webp" alt="" style="position:absolute;left:240px;top:740px;width:343px;height:380px;object-fit:contain">
+<img src="../../media/dragons-2027/dragon-conference.webp" alt="" style="position:absolute;left:535px;top:740px;width:302px;height:380px;object-fit:contain">
+<img src="../../media/dragons-2027/dragon-ringmaster-hero.webp" alt="The seven NFC dragons lined up" style="position:absolute;left:670px;top:650px;width:580px;height:470px;object-fit:contain">
+<img src="../../media/dragons-2027/dragon-art-factory.webp" alt="" style="position:absolute;left:1069px;top:740px;width:331px;height:380px;object-fit:contain">
+<img src="../../media/dragons-2027/dragon-hackathon-ai-day.webp" alt="" style="position:absolute;left:1332px;top:760px;width:353px;height:360px;object-fit:contain">
+<img src="../../media/dragons-2027/dragon-parties.webp" alt="" style="position:absolute;left:1625px;top:720px;width:315px;height:400px;object-fit:contain">
+<div class="col g32 in" style="width:1728px">
+<p class="lab acc">13 — 17 October 2027 · Village Underground, Lisbon</p>
+<h2 class="t t150">See you at the fair</h2>
+<p class="lead" style="width:1300px">Want your own side event somewhere else in Lisbon? We build it: venue, programme, production.</p>
+<p class="lab">Contact us · john@nonfungibleconference.com</p>
+</div>
+<div style="height:420px"></div>
+<aside>The open door: beyond FAIR PLAY, NFC produces side events for partners anywhere in Lisbon during Devcon week.</aside>
+</section>
+
+</div></div>
+
+<nav class="v-bar v-top" aria-label="Deck">
+  <span class="v-title">FAIR PLAY · Village Underground</span>
+</nav>
+<nav class="v-bar v-bottom" aria-label="Slide controls">
+  <button class="v-btn" id="v-prev" type="button" title="Previous (←)" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <span class="v-count" id="v-count" aria-live="polite">1 / 14</span>
+  <button class="v-btn" id="v-next" type="button" title="Next (→)" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <span class="v-sep"></span>
+  <button class="v-btn" id="v-grid" type="button" title="All slides (G)" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><span class="v-hide-sm">Slides</span></button>
+  <button class="v-btn" id="v-notes" type="button" title="Notes (N)" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/></svg><span class="v-hide-sm">Notes</span></button>
+  <a class="v-btn" href="fair-play-devcon.pdf" download title="Download the PDF"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span class="v-hide-sm">PDF</span></a>
+  <button class="v-btn" id="v-fs" type="button" title="Full screen (F)" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+</nav>
+<div class="v-progress" id="v-progress"></div>
+
+<aside id="notes" hidden><h4>Notes · what to say</h4><p></p></aside>
+
+<div id="grid" hidden>
+  <div class="g-head"><h2>FAIR PLAY · Village Underground</h2><button class="v-btn" type="button" data-close>Close · Esc</button></div>
+  <ol><li><button type="button" data-i="0"><img src="thumbs/01.jpg" alt="Slide 1" loading="lazy" width="480" height="270">01</button></li><li><button type="button" data-i="1"><img src="thumbs/02.jpg" alt="Slide 2" loading="lazy" width="480" height="270">02</button></li><li><button type="button" data-i="2"><img src="thumbs/03.jpg" alt="Slide 3" loading="lazy" width="480" height="270">03</button></li><li><button type="button" data-i="3"><img src="thumbs/04.jpg" alt="Slide 4" loading="lazy" width="480" height="270">04</button></li><li><button type="button" data-i="4"><img src="thumbs/05.jpg" alt="Slide 5" loading="lazy" width="480" height="270">05</button></li><li><button type="button" data-i="5"><img src="thumbs/06.jpg" alt="Slide 6" loading="lazy" width="480" height="270">06</button></li><li><button type="button" data-i="6"><img src="thumbs/07.jpg" alt="Slide 7" loading="lazy" width="480" height="270">07</button></li><li><button type="button" data-i="7"><img src="thumbs/08.jpg" alt="Slide 8" loading="lazy" width="480" height="270">08</button></li><li><button type="button" data-i="8"><img src="thumbs/09.jpg" alt="Slide 9" loading="lazy" width="480" height="270">09</button></li><li><button type="button" data-i="9"><img src="thumbs/10.jpg" alt="Slide 10" loading="lazy" width="480" height="270">10</button></li><li><button type="button" data-i="10"><img src="thumbs/11.jpg" alt="Slide 11" loading="lazy" width="480" height="270">11</button></li><li><button type="button" data-i="11"><img src="thumbs/12.jpg" alt="Slide 12" loading="lazy" width="480" height="270">12</button></li><li><button type="button" data-i="12"><img src="thumbs/13.jpg" alt="Slide 13" loading="lazy" width="480" height="270">13</button></li><li><button type="button" data-i="13"><img src="thumbs/14.jpg" alt="Slide 14" loading="lazy" width="480" height="270">14</button></li></ol>
+</div>
+
+<script src="../../assets/viewer.js"></script>
+</body>
+</html>

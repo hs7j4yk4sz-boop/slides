@@ -37,6 +37,15 @@ DECKS = [
          audience='Artists and friends of the event',
          desc='Kawaii Summit 2027 in the new site design: what it is, Lisbon in May, 2026 in figures and pictures, the programme. No prices.',
          claude='https://claude.ai/artifact/7mFd3xDCRnhoKSf8yZk2rM'),
+    # Devcon week (Lisbon, October 2027): their own group on the home page. Source: claude.ai Slides canvases, imported as HTML (src/fpd/, src/sed/).
+    dict(slug='fair-play-devcon', mod='fpd', group='devcon', title='FAIR PLAY · Village Underground',
+         audience='Partners and sponsors during Devcon week',
+         desc='A week of play at Village Underground during Devcon. Custom partner deals.',
+         claude='https://claude.ai/artifact/F2mfMXe3TPJ8KfH8Muzbbd'),
+    dict(slug='side-events-devcon', mod='sed', group='devcon', title='Your side event in Lisbon',
+         audience='Projects and brands that want their own side event',
+         desc='We find the venue, produce the night, fill the room.',
+         claude='https://claude.ai/artifact/TSZGGm9Ef5pcH7oRkvR8UA'),
     dict(slug='ai-residency', mod='ai', home=False, title='AI Residency',
          audience='AI labs: image, video, code',
          desc='One hundred NFC artists create with your model for 90 days, then an exhibition in Lisbon. Plus four more formats and the price list.',
@@ -270,11 +279,10 @@ def hub_page(entries, offers=(), counts=None):
     # the seven dragons along the bottom of the header, as on the closing slides
     order = [('art-fun-fair', 70), ('kawaii-summit', 70), ('conference', 72), ('ringmaster-hero', 92), ('art-factory', 70), ('hackathon-ai-day', 66), ('parties', 74)]
     dragons = ''.join(f'<img src="{media_url("dragons-2027/dragon-" + k + ".png", "")}" alt="" style="height:{h}%">' for k, h in order)
-    cards = []
-    for i, (spec, d) in enumerate(entries, 1):
+    def card(i, spec, d):
         slug, n = spec['slug'], len(d.slides)
         strip = ''.join(f'<img src="decks/{slug}/thumbs/{j:02d}.jpg" alt="" loading="lazy" width="480" height="270">' for j in range(2, min(n, 6) + 1))
-        cards.append(f'''
+        return f'''
 <li class="deck">
   <a class="thumb" href="decks/{slug}/" aria-label="Present {html.escape(spec['title'])}">
     <img src="decks/{slug}/cover.jpg" alt="" width="1280" height="720" loading="{'eager' if i == 1 else 'lazy'}">
@@ -288,7 +296,19 @@ def hub_page(entries, offers=(), counts=None):
     {meta_actions(spec, n, counts or {})}
     <div class="strip" aria-hidden="true">{strip}</div>
   </div>
-</li>''')
+</li>'''
+    main_decks = [(sp, d) for sp, d in entries if not sp.get('group')]
+    devcon = [(sp, d) for sp, d in entries if sp.get('group') == 'devcon']
+    cards = [card(i, sp, d) for i, (sp, d) in enumerate(main_decks, 1)]
+    devcon_cards = [card(i, sp, d) for i, (sp, d) in enumerate(devcon, 1)]
+    devcon_sec = f'''
+  <div class="offers-head floor" id="devcon">
+    <p class="lab">Horizontal · Devcon week</p>
+    <h2>Devcon week · Lisbon, October 2027</h2>
+    <p class="lead">Devcon IX comes to Lisbon, 12 — 14 October 2027. Two decks for the partners of that week: FAIR PLAY at Village Underground, and a side event of their own, produced by us.</p>
+  </div>
+  <ol class="decks">{''.join(devcon_cards)}
+  </ol>''' if devcon else ''
     total = sum(len(d.slides) for _, d in entries)
     return f'''<!doctype html>
 <html lang="en">
@@ -309,8 +329,8 @@ def hub_page(entries, offers=(), counts=None):
     <p class="lab">Internal · NFC Summit team</p>
     <h1>The 2027 decks</h1>
     <p class="lead">Sixth edition, fifth anniversary. 27 — 29 May 2027, Unicorn Factory, Beato, Lisbon.</p>
-    <p class="sub">{len(entries)} presentations · {len(offers)} business decks · updated {today_en()}</p>
-    <p class="jump"><a href="#decks">Presentations</a><a href="#offers">Business</a></p>
+    <p class="sub">{len(main_decks)} presentations · {len(devcon)} Devcon week decks · {len(offers)} business decks · updated {today_en()}</p>
+    <p class="jump"><a href="#decks">Presentations</a><a href="#devcon">Devcon week</a><a href="#offers">Business</a></p>
   </div>
   <div class="dragons" aria-hidden="true">{dragons}</div>
 </header>
@@ -336,6 +356,7 @@ def hub_page(entries, offers=(), counts=None):
   </div>
   <ol class="decks">{''.join(cards)}
   </ol>
+{devcon_sec}
 {offers_section(offers) if offers else ''}
 </main>
 

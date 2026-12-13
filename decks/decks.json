@@ -25,6 +25,16 @@
   "title": "Kawaii Summit · for artists"
  },
  {
+  "slug": "fair-play-devcon",
+  "slides": 14,
+  "title": "FAIR PLAY · Village Underground"
+ },
+ {
+  "slug": "side-events-devcon",
+  "slides": 22,
+  "title": "Your side event in Lisbon"
+ },
+ {
   "slug": "ai-residency",
   "slides": 15,
   "title": "AI Residency"
