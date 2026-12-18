@@ -6,7 +6,7 @@
 Each deck is a Python spec in src/ (gp.py, cs.py, ac.py, cc.py, sa.py) built with the templates of src/nfclib.py.
 Media keys in the specs ('photos-2026/scene-speaker.jpg') point to files in media/.
 """
-import datetime, html, importlib, json, os, re, sys
+import datetime, html, importlib, json, os, re, sys, types
 
 SRC = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(SRC)
@@ -37,6 +37,12 @@ DECKS = [
          audience='Artists and friends of the event',
          desc='Kawaii Summit 2027 in the new site design: what it is, Lisbon in May, 2026 in figures and pictures, the programme. No prices.',
          claude='https://claude.ai/artifact/7mFd3xDCRnhoKSf8yZk2rM'),
+    # AZUL: a product, not a sponsorship offer. static=True: a ready-made scroll page (not slides), copied as it is into decks/azul/
+    # from ~/Projects/azul-deck-v2/site/ (brief v2, 18 Dec 2026); never rebuilt here. render.py captures its screens for the cover, thumbnails and PDF.
+    dict(slug='azul', static=True, title='AZUL · The new azulejo',
+         audience='Artists, collectors and partners',
+         desc='16 artists, one tile each. Collect them, complete the panel.',
+         claude=''),
     # Devcon week (Lisbon, October 2027): their own group on the home page. Source: claude.ai Slides canvases, imported as HTML (src/fpd/, src/sed/).
     dict(slug='fair-play-devcon', mod='fpd', group='devcon', title='FAIR PLAY · Village Underground',
          audience='Partners and sponsors during Devcon week',
@@ -257,6 +263,14 @@ def offers_section(offers):
 
 def meta_actions(spec, n, counts):
     """The slide count and buttons of a home page card. A deck in two versions (versions=[(label, slug), …]) gets one row per version."""
+    if spec.get('static'):
+        slug = spec['slug']
+        pdf = f'\n      <a class="btn" href="decks/{slug}/{slug}.pdf" download>PDF</a>' if os.path.exists(os.path.join(ROOT, 'decks', slug, slug + '.pdf')) else ''
+        return f'''<p class="meta">Scroll page, not slides{f" · PDF of {n} screens" if pdf else ""}</p>
+    <div class="actions">
+      <a class="btn primary" href="decks/{slug}/">Open</a>{pdf}
+      <button class="btn" type="button" data-copy="decks/{slug}/">Copy link</button>
+    </div>'''
     if not spec.get('versions'):
         slug = spec['slug']
         return f'''<p class="meta">{n} slides · speaker notes included</p>
@@ -284,9 +298,9 @@ def hub_page(entries, offers=(), counts=None):
         strip = ''.join(f'<img src="decks/{slug}/thumbs/{j:02d}.jpg" alt="" loading="lazy" width="480" height="270">' for j in range(2, min(n, 6) + 1))
         return f'''
 <li class="deck">
-  <a class="thumb" href="decks/{slug}/" aria-label="Present {html.escape(spec['title'])}">
+  <a class="thumb" href="decks/{slug}/" aria-label="{'Open' if spec.get('static') else 'Present'} {html.escape(spec['title'])}">
     <img src="decks/{slug}/cover.jpg" alt="" width="1280" height="720" loading="{'eager' if i == 1 else 'lazy'}">
-    <span class="play">Present</span>
+    <span class="play">{'Open' if spec.get('static') else 'Present'}</span>
   </a>
   <div class="info">
     <p class="num">{i:02d}</p>
@@ -392,6 +406,12 @@ document.addEventListener('click', function (e) {{
 def main():
     entries = []
     for spec in DECKS:
+        if spec.get('static'):
+            thumbs = os.path.join(ROOT, 'decks', spec['slug'], 'thumbs')
+            n = len([f for f in os.listdir(thumbs) if f.endswith('.jpg')]) if os.path.isdir(thumbs) else 0
+            entries.append((spec, types.SimpleNamespace(slides=[None] * n)))
+            print(f"decks/{spec['slug']}/  static page, {n} screens")
+            continue
         d = load(spec)
         out = os.path.join(ROOT, 'decks', spec['slug'])
         os.makedirs(os.path.join(out, 'thumbs'), exist_ok=True)
@@ -405,7 +425,7 @@ def main():
         offers.append((spec, n))
         print(f"offers/{spec['slug']}/  {n} pages")
     open(os.path.join(ROOT, 'index.html'), 'w').write(hub_page([e for e in entries if e[0].get('home', True)], [o for o in offers if o[0].get('home', True)], {sp['slug']: len(dd.slides) for sp, dd in entries}))
-    json.dump([dict(slug=s['slug'], slides=len(d.slides), title=s['title']) for s, d in entries],
+    json.dump([dict(slug=s['slug'], slides=len(d.slides), title=s['title'], **({'static': True} if s.get('static') else {})) for s, d in entries],
               open(os.path.join(ROOT, 'decks', 'decks.json'), 'w'), ensure_ascii=False, indent=1)
     print('index.html')
 

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AZUL · The new azulejo · by NFC Summit, Lisbon</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="AZUL, the new azulejo: a scrolling presentation of ceramic tiles by 16 artists, one tile each, in a shared azulejo palette, each tile turned four times into a symmetric motif, each with an NFC chip, collected sealed and assembled into one great panel in Lisbon. Night-blue and tile-white pages explain the range, the reveal, the chip and the road to 2030. A product pitch deck.">
+<style>
+@font-face{font-family:"Anton";src:url("assets/fonts/anton-latin-400-normal.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Space Grotesk";font-weight:400;src:url("assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Space Grotesk";font-weight:500;src:url("assets/fonts/space-grotesk-latin-500-normal.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Space Grotesk";font-weight:700;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");font-display:swap}
+:root{--ink:#0A1838;--yel:#F6B800;--blue:#1442B2;--bink:#0E2A6E;--paper:#F7F3EA}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:#fff;font-family:"Space Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.lbl{font-size:clamp(15px,1.25vw,22px);font-weight:700;margin-bottom:22px}
+.yel .lbl{color:var(--blue)}.yel .btn{background:var(--blue);color:#fff} .ink .lbl{color:var(--yel)}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:16px;padding:16px 26px;border-radius:99px;background:var(--yel);color:var(--ink);white-space:nowrap}
+.btn.out{background:transparent;border:2px solid currentColor;color:inherit}
+.bar{position:fixed;left:0;right:0;top:0;z-index:90;display:flex;justify-content:space-between;align-items:center;padding:18px 3vw;pointer-events:none}
+.bar>*{pointer-events:auto}
+.bar .brand{display:flex;align-items:center;gap:14px;font-family:Anton;font-size:22px;letter-spacing:.02em;text-transform:uppercase}
+.bar .brand img{height:30px}
+.bar .btn{padding:11px 20px;font-size:14px}
+.bar.onyel .brand{color:var(--blue);background:var(--paper);padding:6px 12px;border-radius:8px}.bar.onyel .brand img{filter:brightness(0) saturate(100%) invert(19%) sepia(88%) saturate(2900%) hue-rotate(218deg)}
+.bar.onyel .btn{background:var(--blue);color:#fff}
+.grain:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* hero */
+#heroRun{height:330vh;position:relative}
+#hero{position:sticky;top:0;height:100vh;overflow:hidden;background:var(--bink)}#hero:before{content:"";position:absolute;inset:0;background:url(assets/classic.webp) 0 0/180px 180px;opacity:.07}
+#ttl{position:absolute;left:0;right:0;top:50%;text-align:center;transform-origin:50% 0;will-change:transform;z-index:3}
+#ttl .pre{font-size:clamp(16px,1.4vw,24px);font-weight:500;color:#cfcac0;margin-bottom:1vh}
+#ttl h1{font-family:Anton;font-weight:400;font-size:19vw;line-height:.86;color:var(--paper);text-transform:uppercase}
+#ttl .sub{font-size:clamp(18px,1.8vw,32px);font-weight:500;margin-top:1.6vh}
+#ttl .sub b{color:var(--yel);font-weight:700}
+.arrow{position:absolute;left:50%;bottom:4.5vh;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-size:15px;font-weight:500;color:#cfcac0;z-index:3}
+.arrow svg{animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+.ht{position:absolute;left:0;top:0;border-radius:3px;box-shadow:0 16px 34px rgba(0,0,0,.55);will-change:transform;z-index:2}
+.ht img{width:100%;height:100%;display:block;border-radius:3px}
+#tag{position:absolute;left:0;right:0;bottom:6vh;text-align:center;opacity:0;z-index:3}
+#tag p{font-family:Anton;font-size:clamp(28px,3.3vw,58px);line-height:1;text-transform:uppercase}
+#tag p em{font-style:normal;color:var(--yel)}
+/* slides */
+.slide{min-height:100vh;position:relative;overflow:hidden;display:flex;align-items:center;padding:12vh 7vw}
+.ink{background:var(--ink);color:#fff}
+.yel{background:var(--paper);color:var(--blue)}
+.yel:before,.yel:after{content:"";position:absolute;left:0;right:0;height:64px;background:url(assets/classic.webp) 0 0/64px 64px repeat-x;z-index:1}.yel:before{top:0}.yel:after{bottom:0}
+.wrap{width:100%;max-width:1500px;margin:0 auto;position:relative;z-index:2}
+.big{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:clamp(56px,8.6vw,170px);line-height:.9}
+.mid{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:clamp(44px,5.6vw,108px);line-height:.92}
+.lead{font-size:clamp(18px,1.6vw,28px);line-height:1.4;max-width:30em;margin-top:28px}
+.ink .lead{color:#dcd7cc}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.in .rv{opacity:1;transform:none}
+.in .rv.d1{transition-delay:.12s}.in .rv.d2{transition-delay:.24s}.in .rv.d3{transition-delay:.36s}.in .rv.d4{transition-delay:.48s}.in .rv.d5{transition-delay:.6s}
+.dragon{position:absolute;z-index:1;pointer-events:none}.panel{position:absolute;z-index:1;pointer-events:none;border-radius:4px;box-shadow:0 40px 80px rgba(14,42,110,.35)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:3vw;margin-top:7vh;border-top:2px solid rgba(255,255,255,.18);padding-top:4vh}
+.stats b{display:block;font-family:Anton;font-weight:400;font-size:clamp(60px,7vw,140px);line-height:.9;color:var(--yel)}
+.stats span{display:block;font-size:clamp(16px,1.3vw,24px);font-weight:700;margin-top:10px}
+.stats small{display:block;font-size:clamp(14px,1.05vw,18px);color:#bdb8ae;margin-top:6px;line-height:1.4}
+/* mosaic */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.mos{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;width:min(36vw,60vh);margin:0 auto;transition:gap 1.4s cubic-bezier(.2,.7,.2,1) .5s;background:transparent}
+.in .mos{gap:4px}
+.mos img{width:100%;display:block;border-radius:3px;box-shadow:0 10px 22px rgba(14,42,110,.3);transition:transform 1.4s cubic-bezier(.2,.7,.2,1) .5s}
+.mos img{transform:rotate(var(--r)) scale(.9)}.in .mos img{transform:rotate(var(--r))}
+.pal{display:flex;flex-wrap:wrap;gap:8px;margin-top:4vh}.pal span{padding:9px 14px;border-radius:99px;color:#fff;font-weight:700;font-size:clamp(13px,1vw,16px);border:1px solid rgba(10,24,56,.15)}
+.mos-cap{display:flex;justify-content:space-between;margin:18px auto 0;width:min(36vw,60vh);font-weight:700;font-size:clamp(14px,1.05vw,18px)}
+/* cut open */
+#cutRun{height:380vh;position:relative}
+#cut{position:sticky;top:0;height:100vh;overflow:hidden;background:#0B1A3F;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0 7vw}
+#cut .txt{position:relative;height:60vh}
+#cut .step{position:absolute;left:0;top:50%;transform:translateY(-50%);opacity:0;transition:opacity .5s}
+#cut .step.on{opacity:1}
+#scene{position:relative;width:min(40vh,34vw);aspect-ratio:1;margin:0 auto;perspective:1400px}
+#tileC{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+#tileC .f,#tileC .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+#tileC .b{transform:rotateY(180deg)}
+#tileC img{width:100%;height:100%;display:block}
+.wp{position:absolute;inset:-6%;will-change:transform;backface-visibility:hidden}
+.wp img{width:100%;height:100%;display:block;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5))}
+#wTop{clip-path:inset(0 0 50% 0);transform-origin:50% 0}
+#wBot{clip-path:inset(50% 0 0 0);transform-origin:50% 100%}
+#cutLine{position:absolute;left:-6%;top:50%;height:3px;margin-top:-1.5px;background:repeating-linear-gradient(90deg,#0B0B0B 0 10px,transparent 10px 16px);width:0;z-index:5}
+#scis{position:absolute;top:50%;left:-6%;width:44px;height:44px;margin:-22px 0 0 -22px;z-index:6}
+.glow{position:absolute;inset:-30%;background:radial-gradient(circle,rgba(246,184,0,.35),rgba(246,184,0,0) 60%);opacity:0;z-index:-1}
+/* why nfc */
+.nfc3{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw;margin-top:6vh}
+.nfc3 .let{font-family:Anton;font-size:clamp(90px,10vw,200px);line-height:.85;color:rgba(20,66,178,.22)}
+.nfc3 .let em{font-style:normal;color:var(--blue)}
+.nfc3 h3{font-size:clamp(20px,1.7vw,30px);font-weight:700;margin:18px 0 10px}
+.nfc3 p{font-size:clamp(16px,1.2vw,21px);line-height:1.45}
+/* tap */
+.tap{display:grid;grid-template-columns:1.1fr .9fr;gap:5vw;align-items:center}
+.steps{margin-top:6vh;display:grid;gap:3.6vh}
+.steps>div{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:start}
+.steps b{font-family:Anton;font-weight:400;font-size:clamp(48px,4.4vw,84px);line-height:.85;color:var(--yel)}
+.steps h3{font-size:clamp(20px,1.6vw,28px);font-weight:700}
+.steps p{font-size:clamp(15px,1.15vw,20px);color:#cfcac0;line-height:1.45;margin-top:6px}
+.back{width:min(30vw,48vh);margin:0 auto;border-radius:4px;box-shadow:0 30px 60px rgba(0,0,0,.6);display:block}
+/* range */
+.range{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:6vh;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.14)}
+.range div{background:var(--ink);padding:3.4vh 2vw}
+.range b{display:block;font-family:Anton;font-weight:400;font-size:clamp(30px,2.6vw,50px);text-transform:uppercase}
+.range i{font-style:normal;display:block;color:var(--yel);font-weight:700;font-size:clamp(16px,1.2vw,21px);margin:8px 0}
+.range small{display:block;font-size:clamp(14px,1.05vw,18px);color:#cfcac0;line-height:1.45}
+/* made in portugal */
+.made{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw;margin-top:6vh}
+.made h3{font-family:Anton;font-weight:400;text-transform:uppercase;font-size:clamp(30px,2.6vw,50px);line-height:.95}
+.made p{font-size:clamp(16px,1.2vw,21px);line-height:1.45;margin-top:12px}
+.where{display:flex;flex-wrap:wrap;gap:12px;margin-top:6vh}
+.where span{border:2px solid var(--blue);border-radius:99px;padding:10px 20px;font-weight:700;font-size:clamp(15px,1.1vw,19px)}
+/* road */
+.road{display:grid;grid-template-columns:repeat(4,1fr);gap:2.4vw;margin-top:7vh;position:relative}
+.road:before{content:"";position:absolute;left:0;right:0;top:3.6vw;height:2px;background:rgba(255,255,255,.2)}
+.road b{font-family:Anton;font-weight:400;font-size:clamp(50px,5vw,96px);line-height:.85;color:var(--yel);background:var(--ink);padding-right:16px;display:inline-block;position:relative}
+.road h3{font-size:clamp(19px,1.5vw,27px);font-weight:700;margin:22px 0 8px}
+.road p{font-size:clamp(15px,1.1vw,19px);color:#cfcac0;line-height:1.45}
+.road .now b{color:var(--ink);background:var(--yel);padding:0 14px}
+/* wall finale */
+#wallRun{height:320vh;position:relative}
+#wallS{position:sticky;top:0;height:100vh;overflow:hidden;background:var(--bink);padding:10vh 5vw 5vh;display:flex;flex-direction:column;gap:3vh}
+#wallS .head{display:flex;justify-content:space-between;align-items:flex-end;gap:4vw}
+#wallS .big{font-size:clamp(54px,6.4vw,130px)}
+#wallS .cnt{font-family:Anton;font-size:clamp(36px,3.6vw,70px);color:var(--yel);line-height:1;text-align:right}
+#wallS .cnt small{font-family:"Space Grotesk";font-size:clamp(14px,1.1vw,19px);color:#cfcac0;font-weight:500;display:block;margin-top:6px}
+#wall{position:absolute;right:5vw;top:13vh;bottom:7vh;display:flex;align-items:center;justify-content:flex-end;width:50vw}
+#wallS .head{flex-direction:column;align-items:flex-start;max-width:42vw}#wallS .cnt{text-align:left}
+#join{flex-direction:column;align-items:flex-start !important;max-width:42vw;margin-top:auto}
+#wallG{transform:rotate(3deg)}
+#wallG{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr);gap:6px;background:#E1DCD0;padding:6px;border-radius:4px;width:var(--side,60vh);height:var(--side,60vh);flex:none;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+#wallG .blk{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:1px;background:rgba(225,220,208,.25)}
+#wallG i{display:block;aspect-ratio:1/1;width:100%;background:#161616;background-size:cover;opacity:.12;transform:rotate(var(--r)) scale(.6);transition:opacity .4s,transform .5s cubic-bezier(.2,.8,.2,1)}
+#wallG i.on{opacity:1;transform:rotate(var(--r))}
+#join{display:flex;gap:4vw;align-items:center;opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}
+#join.on{opacity:1;transform:none}
+#join p{font-size:clamp(16px,1.3vw,22px);color:#dcd7cc;max-width:34em}
+#join .ctas{display:flex;flex-wrap:wrap;gap:12px}
+footer{padding:5vh 7vw;display:flex;justify-content:space-between;gap:20px;font-size:14px;color:#9d988f;background:var(--ink);border-top:1px solid #222}
+.proto{position:fixed;left:12px;bottom:12px;z-index:99;font-size:12px;background:var(--yel);color:var(--ink);padding:5px 10px;border-radius:6px;font-weight:700}
+@media (max-width:860px){
+ #ttl h1{font-size:27vw}.stats,.nfc3,.road,.made{grid-template-columns:1fr 1fr}.two,.tap{grid-template-columns:1fr}
+ .range{grid-template-columns:1fr}.mos,.mos-cap{width:80vw}#cut{grid-template-columns:1fr;padding-top:10vh}#scene{width:60vw}
+ #wallS .head,#join{flex-direction:column;align-items:flex-start}#wall{position:static;width:auto;flex:1;min-height:0;justify-content:center}#wallS .head,#join{max-width:none}.dragon,.panel{opacity:.3}.back{width:70vw}
+ /* phones: a compact head and buttons, so the great panel keeps a real square size (it fell to 0 on an iPhone) */
+ #wallS{padding:9vh 5vw 3vh;gap:2vh}#wallS .big{font-size:clamp(40px,12vw,64px);text-wrap:balance}
+ #wallS .head{flex-direction:row;align-items:flex-end;justify-content:space-between;gap:16px}#wallS .cnt{text-align:right}#wallS .cnt small{font-size:13px}
+ #join{gap:12px}#join p{font-size:14px}#join .ctas{gap:8px}#join .btn{padding:10px 14px;font-size:13px}
+}
+@media (max-width:860px) and (orientation:landscape){
+ #wallS{padding:6vh 5vw 2vh;gap:1vh}#wall{position:absolute;right:4vw;top:8vh;bottom:4vh;width:46vw}#wallS .head,#join{max-width:48vw}#wallS .big{font-size:clamp(32px,6vw,54px)}
+}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"><div class="brand">AZUL <span style="opacity:.55;font-size:.6em;margin-left:2px">×</span><img src="assets/logo-nfc-jaune.png" alt="NFC Summit"></div><a class="btn" href="#join">Be part of it</a></div>
+
+<!-- 1. Cover -->
+<div id="heroRun"><section id="hero" class="grain">
+ <div id="ttl"><div class="pre">AZUL × NFC</div><h1 style="font-size:30vw">AZUL</h1><div class="sub"><b>The new azulejo.</b> 16 artists of today reinvent the Portuguese tile.</div></div>
+ <div class="arrow" id="arrow">Scroll to know more<svg width="22" height="30" viewBox="0 0 22 30" fill="none" stroke="#F6B800" stroke-width="2.5"><path d="M11 2v24M2 17l9 9 9-9"/></svg></div>
+ <div id="htiles"></div>
+ <div id="tag"><p>The Portuguese tile, <em>reinvented</em><br>by 16 artists.</p></div>
+</section></div>
+
+<!-- 2. Pause -->
+<section class="slide yel" data-bar="yel">
+ <img class="panel" src="assets/panel16.webp" alt="" style="right:-16vh;top:16vh;height:66vh;transform:rotate(-6deg)">
+ <div class="wrap"><div class="lbl rv">The idea</div><div class="big rv d1">Every tile<br>is an artwork.</div>
+ <p class="lead rv d2">Lisbon has dressed its walls in azulejos for five hundred years. AZUL hands the tile to today's artists, and turns it into something you collect, trade and complete. One artist, one tile.</p></div>
+</section>
+
+<!-- 3. Numbers -->
+<section class="slide ink">
+ <div class="wrap"><div class="lbl rv">The collection</div><div class="mid rv d1">16 artists. 16 tiles.<br>One great panel.</div>
+ <div class="stats">
+  <div class="rv d1"><b>16</b><span>artists per series</span><small>Selected generative and digital artists from the NFC Summit network.</small></div>
+  <div class="rv d2"><b>1</b><span>tile per artist</span><small>One artist, one tile. 10 × 10 cm, fired in Portugal.</small></div>
+  <div class="rv d3"><b>6</b><span>colours for everyone</span><small>The azulejo palette: two blues, white, black, yellow, grey.</small></div>
+  <div class="rv d4"><b>1</b><span>series a year</span><small>A new wall every year, up to 2030.</small></div>
+ </div></div>
+</section>
+
+<!-- 4. The rule: palette and symmetry -->
+<section class="slide yel" data-bar="yel">
+ <div class="wrap two">
+  <div><div class="lbl rv">The rule</div><div class="mid rv d1">One palette.<br>One symmetry.</div>
+   <p class="lead rv d2">Every artist works with the same two constraints: the azulejo palette, and central symmetry. Four copies of one tile, each turned a quarter, make one motif. That is how azulejos always worked, and a natural brief for generative artists.</p>
+   <div class="pal rv d3"><span style="background:#0E2A6E">Blue</span><span style="background:#4F86D9">Second blue</span><span style="background:#F7F3EA;color:#0A1838">White</span><span style="background:#111">Black</span><span style="background:#F6B800;color:#0A1838">Yellow</span><span style="background:#9A9A96">Grey</span></div></div>
+  <div><div class="mos" id="mos"></div><div class="mos-cap rv d3"><span>1 tile · 10 × 10 cm</span><span>4 tiles, turned · 20 × 20 cm</span></div></div>
+ </div>
+</section>
+
+<!-- 5. Cut it open (pinned) -->
+<div id="cutRun"><section id="cut">
+ <div class="txt">
+  <div class="step" data-s="0"><div class="lbl" style="color:var(--yel)">The opening</div><div class="mid">Sealed,<br>like azulejos<br>always were.</div><p class="lead">Each mystery tile travels in tissue paper, closed with a seal. You don't know which of the 16 artists is inside.</p></div>
+  <div class="step" data-s="1"><div class="lbl" style="color:var(--yel)">The opening</div><div class="mid">Cut it<br>open.</div><p class="lead">Follow the line. Online, you open it with your finger.</p></div>
+  <div class="step" data-s="2"><div class="lbl" style="color:var(--yel)">The reveal</div><div class="mid">One artist.<br>One tile.</div><p class="lead">A fired ceramic tile, a complete artwork. Fifteen more artists to find.</p></div>
+  <div class="step" data-s="3"><div class="lbl" style="color:var(--yel)">The back</div><div class="mid">Its place.<br>Its chip.</div><p class="lead">Under the cork: its number in the series (07 / 16), the artist, the year, and an NFC chip that gives the tile its digital twin.</p></div>
+ </div>
+ <div id="scene">
+  <div class="glow" id="glow"></div>
+  <div id="tileC"><div class="f"><img src="assets/t/a07.webp" alt="Tile front"></div><div class="b"><img src="assets/tile-back.webp" alt="Tile back with NFC chip"></div></div>
+  <div class="wp" id="wBot"><img src="assets/wrap.webp" alt=""></div>
+  <div class="wp" id="wTop"><img src="assets/wrap.webp" alt=""></div>
+  <div id="cutLine"></div>
+  <svg id="scis" viewBox="0 0 48 48" fill="none" stroke="#F6B800" stroke-width="3"><circle cx="10" cy="14" r="7"/><circle cx="10" cy="34" r="7"/><path d="M16 18l28 14M16 30l28-14"/></svg>
+ </div>
+</section></div>
+
+<!-- 6. Why NFC -->
+<section class="slide yel" data-bar="yel">
+ <div class="wrap"><div class="lbl rv">Why NFC</div><div class="mid rv d1">Three letters,<br>three reasons.</div>
+ <div class="nfc3">
+  <div class="rv d1"><div class="let"><em>N</em>FC</div><h3>Near Field Communication</h3><p>Tap the tile with your phone. It takes its place on your Wall.</p></div>
+  <div class="rv d2"><div class="let">N<em>F</em>C</div><h3>Non-Fungible Ceramics</h3><p>Every tile is numbered and authenticated. No two alike, no fakes.</p></div>
+  <div class="rv d3"><div class="let">NF<em>C</em></div><h3>Non Fungible Conference</h3><p>Born at NFC Summit Lisbon. The collection keeps the festival alive all year.</p></div>
+ </div></div>
+</section>
+
+<!-- 7. Tap to collect -->
+<section class="slide ink" style="background:#0B1A3F">
+ <div class="wrap tap">
+  <div><div class="lbl rv">Tap to collect</div><div class="mid rv d1">A real tile.<br>A digital twin.</div>
+   <div class="steps">
+    <div class="rv d1"><b>1</b><div><h3>Get a tile</h3><p>A mystery tile or a large limited tile. In Lisbon shops, at NFC Summit, online.</p></div></div>
+    <div class="rv d2"><b>2</b><div><h3>Tap the back</h3><p>The chip under the cork opens your collection. Your wallet is created with an email. No seed phrase.</p></div></div>
+    <div class="rv d3"><b>3</b><div><h3>See your place on the Wall</h3><p>Every tile you own lights up on the online Wall, and on the real one in Lisbon.</p></div></div>
+   </div></div>
+  <img class="back rv d2" src="assets/tile-back.webp" alt="The back of a tile: cork and NFC chip">
+ </div>
+</section>
+
+<!-- 8. The range -->
+<section class="slide ink">
+ <div class="wrap"><div class="lbl rv">The range</div><div class="mid rv d1">From one tile<br>to a whole panel.</div>
+ <div class="range">
+  <div class="rv d1"><b>AZUL tile</b><i>10 × 10 cm · €19</i><small>Sealed in tissue paper. Cut it open to find the artist.</small></div>
+  <div class="rv d2"><b>Large tile</b><i>Limited series · 15 × 15 cm · €29</i><small>The same artists, in a larger limited series.</small></div>
+  <div class="rv d3"><b>Brand tiles</b><i>From €5,000</i><small>100 tiles in your colours by an artist, one giant panel, a reveal moment at NFC.</small></div>
+ </div>
+ <p class="rv d4" style="margin-top:3vh;color:#cfcac0;font-size:clamp(14px,1.05vw,18px)">Signed tiles, hand-painted editions and unique panels: announced with the first series.</p>
+ </div></div>
+</section>
+
+<!-- 9. Made in Portugal -->
+<section class="slide yel" data-bar="yel">
+ 
+ <div class="wrap"><div class="lbl rv">Made in Portugal</div><div class="mid rv d1">Fired, not printed.</div>
+ <div class="made">
+  <div class="rv d1"><h3>Ceramic decal</h3><p>The image is fired into the glaze. A real azulejo that lasts, inside and out.</p></div>
+  <div class="rv d2"><h3>Painted by hand</h3><p>Lisbon workshops repaint the limited editions and the unique panels.</p></div>
+  <div class="rv d3"><h3>Sold all year</h3><p>Lisbon's number one souvenir, made by artists, for visitors and collectors.</p></div>
+ </div>
+ <div class="where rv d3"><span>NFC Summit Lisbon · May</span><span>Gallery shops in Lisbon</span><span>Devcon · October</span><span>Online, all year</span></div></div>
+</section>
+
+<!-- 10. Pause -->
+<section class="slide ink">
+ <img class="panel" src="assets/panel16.webp" alt="" style="right:4vw;top:50%;height:60vh;transform:translateY(-50%) rotate(4deg)">
+ <div class="wrap"><div class="big rv">Complete<br>the panel.</div><p class="lead rv d1">Sixteen artists, sixteen tiles. Find them all and your panel is complete.</p></div>
+</section>
+
+<!-- 11. Road to 2030 -->
+<section class="slide ink" style="background:#0B1A3F">
+ <div class="wrap"><div class="lbl rv">Road to 2030</div><div class="mid rv d1">One panel a year.</div>
+ <div class="road">
+  <div class="now rv d1"><b>2027</b><h3>Series 01 · Lisboa</h3><p>The first Wall is unveiled at NFC Summit, Unicorn Factory, May 27–29.</p></div>
+  <div class="rv d2"><b>2028</b><h3>Series 02</h3><p>A second wall, 16 new artists.</p></div>
+  <div class="rv d3"><b>2029</b><h3>Series 03</h3><p>A third wall. The collection reaches 48 artists.</p></div>
+  <div class="rv d4"><b>2030</b><h3>Series Mundial</h3><p>The year Portugal, Morocco and Spain host the World Cup. A wall in all three countries.</p></div>
+ </div></div>
+</section>
+
+<!-- 12. The Wall (pinned) -->
+<div id="wallRun"><section id="wallS">
+ <div class="head"><div><div class="lbl" style="color:var(--yel)">The great panel · 2027</div><div class="big">Be part of it.</div></div>
+  <div class="cnt"><span id="cnum">0</span> / 16<small>artists on the panel</small></div></div>
+ <div id="wall"><div id="wallG"></div></div>
+ <div id="join"><p>Artists, collectors and partners: the first great panel goes up in Lisbon on May 27, 2027.</p>
+  <div class="ctas"><a class="btn" href="mailto:john@nonfungibleconference.com?subject=AZUL%20-%20Join%20as%20an%20artist">Join as an artist</a><a class="btn out" href="mailto:john@nonfungibleconference.com?subject=AZUL%20-%20Brand%20tiles">Put your tile on the panel</a><a class="btn out" href="mailto:john@nonfungibleconference.com?subject=AZUL%20-%20Reserve%20tiles">Reserve your tiles</a></div><p style="margin-top:2vh;font-size:15px;opacity:.75">Contact: John Karp · john@nonfungibleconference.com</p></div>
+</section></div>
+
+<footer><div>AZUL × NFC · by NFC Summit, Lisbon</div><div>Artworks and patterns shown as examples only.</div></footer>
+<div class="proto">Prototype · internal</div>
+
+<script>
+(function(){
+var A='assets/';
+function cl(x){return x<0?0:x>1?1:x} function seg(t,a,b){return cl((t-a)/(b-a))}
+function eo(x){return 1-Math.pow(1-x,3)} function eio(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
+// hero: nine tiles of one mosaic fly in from the right
+function TL(n){return A+'t/a'+(n<9?'0':'')+(n+1)+'.webp'}
+var hbox=document.getElementById('htiles');
+var hts=[];for(var k=0;k<16;k++){var d=document.createElement('div');d.className='ht';d.innerHTML='<img src="'+TL(k)+'" alt="">';hbox.appendChild(d);hts.push(d)}
+var ordH=[3,7,11,15,2,6,10,14,1,5,9,13,0,4,8,12];
+// mosaic section
+var ROT=[0,90,270,180];var mos=document.getElementById('mos');for(var k=0;k<4;k++){var im=document.createElement('img');im.src=TL(2);im.alt='';im.style.setProperty('--r',ROT[k]+'deg');mos.appendChild(im)}
+// wall: the great panel, 4 x 4 artists, each as 4 copies of its tile turned 0/90/180/270 around the block centre
+var wg=document.getElementById('wallG'),blocks=[];
+for(var m=0;m<16;m++){var bk=document.createElement('div');bk.className='blk';var arr=[];
+ for(var q=0;q<4;q++){var i=document.createElement('i');i.style.backgroundImage='url('+TL(m)+')';i.style.setProperty('--r',ROT[q]+'deg');bk.appendChild(i);arr.push(i)}
+ wg.appendChild(bk);blocks.push(arr)}
+var order=blocks.map(function(_,k){return k});for(var k=order.length-1;k>0;k--){var x=Math.sin(k*91.7)*10000;x=x-Math.floor(x);var j=Math.floor(x*(k+1));var t=order[k];order[k]=order[j];order[j]=t}
+var run=document.getElementById('heroRun'),ttl=document.getElementById('ttl'),tag=document.getElementById('tag'),arrow=document.getElementById('arrow');
+var cutRun=document.getElementById('cutRun'),tileC=document.getElementById('tileC'),wTop=document.getElementById('wTop'),wBot=document.getElementById('wBot'),cutLine=document.getElementById('cutLine'),scis=document.getElementById('scis'),glow=document.getElementById('glow'),steps=[].slice.call(document.querySelectorAll('#cut .step'));
+var wallBox=document.getElementById('wall'),wallRun=document.getElementById('wallRun'),cnum=document.getElementById('cnum'),join=document.getElementById('join');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.25});
+document.querySelectorAll('.slide').forEach(function(s){io.observe(s)});
+var bar=document.getElementById('bar'),yels=[].slice.call(document.querySelectorAll('[data-bar=yel]'));
+var shown=-1;
+function prog(el){return cl((scrollY-el.offsetTop)/(el.offsetHeight-innerHeight))}
+function frame(){
+ var vw=innerWidth,vh=innerHeight,mob=vw<860;
+ // HERO
+ var p=prog(run);
+ var up=eio(seg(p,.04,.38)), th=ttl.offsetHeight, y0=vh/2-th/2, y1=vh*(mob?.1:.08), s=1-up*(mob?.5:.6);
+ ttl.style.transform='translateY('+(y0+(y1-y0)*up-vh/2)+'px) scale('+s+')';
+ arrow.style.opacity=1-seg(p,0,.06);
+ var T=Math.min(vh*.095,vw*.085), G=5, M=T*4+G*3, ox=vw/2-M/2, oy=vh*(mob?.4:.36);
+ hts.forEach(function(d,k){var q=ordH.indexOf(k), t=eo(seg(p,.12+q*.032,.4+q*.032));
+  var tx=ox+(k%4)*(T+G), ty=oy+Math.floor(k/4)*(T+G);
+  var sx=vw+T*(1+q*.4), sy=ty-vh*.05+q*6;
+  var x=sx+(tx-sx)*t, y=sy+(ty-sy)*t;
+  d.style.width=d.style.height=T+'px';
+  d.style.transform='translate('+x+'px,'+y+'px) rotate('+((1-t)*-18)+'deg)'});
+ var tg=seg(p,.84,.94); tag.style.opacity=tg; tag.style.transform='translateY('+((1-tg)*24)+'px)';
+ // CUT
+ var c=prog(cutRun);
+ var cutP=eio(seg(c,.16,.38)), open=eio(seg(c,.4,.56)), lift=eo(seg(c,.5,.62)), flip=eio(seg(c,.7,.84));
+ cutLine.style.width=(cutP*112)+'%'; cutLine.style.opacity=open>0.05?0:1;
+ scis.style.left=(-6+cutP*112)+'%'; scis.style.opacity=(cutP>0&&open<0.05)?1:0;
+ wTop.style.transform='translateY('+(-open*35)+'%) rotateX('+(open*70)+'deg)'; wTop.style.opacity=1-seg(c,.5,.58);
+ wBot.style.transform='translateY('+(open*35)+'%) rotateX('+(-open*70)+'deg)'; wBot.style.opacity=1-seg(c,.5,.58);
+ tileC.style.transform='translateY('+(-lift*4)+'%) scale('+(0.92+lift*.08)+') rotateY('+(flip*180)+'deg)';
+ glow.style.opacity=lift*(1-flip*.5);
+ var st=c<.14?0:c<.42?1:c<.68?2:3; steps.forEach(function(e,k){e.classList.toggle('on',k===st)});
+ // bar
+ bar.classList.toggle('onyel',yels.some(function(s){var r=s.getBoundingClientRect();return r.top<40&&r.bottom>40}));
+ // WALL
+ var side=Math.floor(Math.min(wallBox.clientWidth,wallBox.clientHeight)); if(side>0&&side!==wg._s){wg._s=side;wg.style.setProperty('--side',side+'px')}
+ var w=prog(wallRun), want=Math.round(eo(seg(w,.04,.72))*16);
+ if(want!==shown){order.forEach(function(ix,k){blocks[ix].forEach(function(e){e.classList.toggle('on',k<want)})});shown=want;cnum.textContent=want}
+ join.classList.toggle('on',w>.6);
+ requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

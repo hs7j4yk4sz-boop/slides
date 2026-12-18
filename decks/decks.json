@@ -25,6 +25,12 @@
   "title": "Kawaii Summit · for artists"
  },
  {
+  "slug": "azul",
+  "slides": 13,
+  "title": "AZUL · The new azulejo",
+  "static": true
+ },
+ {
   "slug": "fair-play-devcon",
   "slides": 14,
   "title": "FAIR PLAY · Village Underground"
